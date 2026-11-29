@@ -1,0 +1,14 @@
+﻿modele;indicateur;valeur
+K-means;k retenu;4.0000
+K-means;silhouette;0.1710
+DBSCAN;eps;2.0200
+DBSCAN;min_samples;12.0000
+DBSCAN;communes atypiques;106.0000
+DBSCAN;atypiques aussi dans le top 100 des contrôles;1.0000
+Règle naïve (taux national);MAE (pass pour 1 000 jeunes);38.6000
+Règle naïve (taux national);R²;-0.0040
+Régression linéaire;MAE (pass pour 1 000 jeunes);36.7000
+Régression linéaire;R²;0.1310
+Forêt aléatoire;MAE (pass pour 1 000 jeunes);33.9000
+Forêt aléatoire;R²;0.2600
+Forêt aléatoire;pass manquants dans les communes sous la prévision;182203.0000

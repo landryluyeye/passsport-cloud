@@ -1,0 +1,14 @@
+﻿fichier;octets;lignes;colonnes;source
+passsport/activations_2022.csv;139156855;1225283.0000;10.0000;API data.gouv.fr, ressource ac42a285-7579-4515-bce5-92ed475e15f0
+passsport/activations_2023.csv;156303806;1377510.0000;10.0000;API data.gouv.fr, ressource ca287eaa-f1b6-4d24-8575-b570c8c3eb0f
+passsport/activations_2024.csv;186857156;1650299.0000;10.0000;API data.gouv.fr, ressource ba29e518-3595-424e-93e7-feca5c5747bc
+licences/lic-data-2019.csv;266754279;939328.0000;54.0000;API data.gouv.fr, ressource 9b002e32-0ec9-40fc-9292-cddeae4416c6
+licences/lic-data-2023.csv;256370260;1014746.0000;46.0000;API data.gouv.fr, ressource 3da4eb46-8a73-47d5-b9b5-3f260d4f045b
+licences/clubs-data-2019.csv;14323890;119895.0000;12.0000;API data.gouv.fr, ressource cf4f75b6-e68a-4e82-9b6b-108303b50242
+licences/clubs-data-2023.csv;15923701;121700.0000;15.0000;API data.gouv.fr, ressource 880cca20-3300-4f93-8b67-4de515b42dc9
+passsport/passsport_fede_2024.csv;825072;6841.0000;10.0000;data.gouv.fr, organisation pass Sport (inscrits 2024 par fédération)
+referentiels/v_commune_2024.csv;3569408;37544.0000;12.0000;INSEE, Code officiel géographique 2024
+referentiels/TD_POP1B_2021_csv.zip;39885840;;;INSEE, population par commune et âge 2021
+referentiels/ars_s_type_sitfam_d_dep.csv;1901927;14536.0000;10.0000;CNAF (data.caf.fr), allocataires ARS par département
+referentiels/listeqp2024-cog2025.csv;197147;1618.0000;10.0000;ANCT, quartiers prioritaires 2024
+referentiels/liste-1514qp2015.xlsx;63912;;;ANCT, quartiers prioritaires 2015

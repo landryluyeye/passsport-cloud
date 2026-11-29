@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "c4f58f2bb1e3a3b1eb98",
+  "displayName": "Méthode et qualité des données",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920
+}

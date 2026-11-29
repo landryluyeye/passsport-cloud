@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "794222d5b33edd2899d9",
+  "displayName": "Où agir ? Les territoires à cibler",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920
+}

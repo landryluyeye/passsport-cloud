@@ -1,0 +1,251 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "2719af9d8ec7b6249013",
+  "position": {
+    "x": 660,
+    "y": 305,
+    "z": 1900,
+    "height": 355,
+    "width": 1220,
+    "tabOrder": 1900
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_profils_kmeans"
+                    }
+                  },
+                  "Property": "profil"
+                }
+              },
+              "queryRef": "ml_profils_kmeans.profil",
+              "nativeQueryRef": "Profil",
+              "displayName": "Profil"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_profils_kmeans"
+                    }
+                  },
+                  "Property": "communes"
+                }
+              },
+              "queryRef": "ml_profils_kmeans.communes",
+              "nativeQueryRef": "Communes",
+              "displayName": "Communes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_profils_kmeans"
+                    }
+                  },
+                  "Property": "pass_pour_1000"
+                }
+              },
+              "queryRef": "ml_profils_kmeans.pass_pour_1000",
+              "nativeQueryRef": "Pass / 1 000 jeunes",
+              "displayName": "Pass / 1 000 jeunes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_profils_kmeans"
+                    }
+                  },
+                  "Property": "licences_pour_100"
+                }
+              },
+              "queryRef": "ml_profils_kmeans.licences_pour_100",
+              "nativeQueryRef": "Licences / 100 jeunes",
+              "displayName": "Licences / 100 jeunes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_profils_kmeans"
+                    }
+                  },
+                  "Property": "clubs_pour_1000"
+                }
+              },
+              "queryRef": "ml_profils_kmeans.clubs_pour_1000",
+              "nativeQueryRef": "Clubs / 1 000 jeunes",
+              "displayName": "Clubs / 1 000 jeunes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_profils_kmeans"
+                    }
+                  },
+                  "Property": "taux_ars_dep"
+                }
+              },
+              "queryRef": "ml_profils_kmeans.taux_ars_dep",
+              "nativeQueryRef": "Taux ARS dép.",
+              "displayName": "Taux ARS dép."
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_profils_kmeans"
+                    }
+                  },
+                  "Property": "evolution_pass"
+                }
+              },
+              "queryRef": "ml_profils_kmeans.evolution_pass",
+              "nativeQueryRef": "Évolution pass",
+              "displayName": "Évolution pass"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Portrait médian de chaque profil'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2D2C'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D5E3E2'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

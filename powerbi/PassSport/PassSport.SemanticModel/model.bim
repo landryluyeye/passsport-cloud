@@ -1,0 +1,2360 @@
+{
+  "name": "PassSport",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "fr-FR",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "fr-FR",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "tables": [
+      {
+        "name": "q1_saisons",
+        "columns": [
+          {
+            "name": "saison",
+            "dataType": "string",
+            "sourceColumn": "saison",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "activations",
+            "dataType": "int64",
+            "sourceColumn": "activations",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "filles",
+            "dataType": "int64",
+            "sourceColumn": "filles",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "a_6_13",
+            "dataType": "int64",
+            "sourceColumn": "a_6_13",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "a_14_17",
+            "dataType": "int64",
+            "sourceColumn": "a_14_17",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "a_18_30",
+            "dataType": "int64",
+            "sourceColumn": "a_18_30",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "communes",
+            "dataType": "int64",
+            "sourceColumn": "communes",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "federations",
+            "dataType": "int64",
+            "sourceColumn": "federations",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q1_saisons",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q1_saisons\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"saison\", type text}, {\"activations\", Int64.Type}, {\"filles\", Int64.Type}, {\"a_6_13\", Int64.Type}, {\"a_14_17\", Int64.Type}, {\"a_18_30\", Int64.Type}, {\"communes\", Int64.Type}, {\"federations\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q1_departements_2024_2025",
+        "columns": [
+          {
+            "name": "dep",
+            "dataType": "string",
+            "sourceColumn": "dep",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region",
+            "dataType": "string",
+            "sourceColumn": "region",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "code_entite",
+            "dataType": "string",
+            "sourceColumn": "code_entite",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "activations",
+            "dataType": "int64",
+            "sourceColumn": "activations",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "a_6_17",
+            "dataType": "int64",
+            "sourceColumn": "a_6_17",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "a_6_17_ars",
+            "dataType": "int64",
+            "sourceColumn": "a_6_17_ars",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "pop_6_13",
+            "dataType": "double",
+            "sourceColumn": "pop_6_13",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "pop_14_17",
+            "dataType": "double",
+            "sourceColumn": "pop_14_17",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "nom_dep",
+            "dataType": "string",
+            "sourceColumn": "nom_dep",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "foyers",
+            "dataType": "double",
+            "sourceColumn": "foyers",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "enfants_estimes",
+            "dataType": "double",
+            "sourceColumn": "enfants_estimes",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "penetration_6_17_pour_1000",
+            "dataType": "double",
+            "sourceColumn": "penetration_6_17_pour_1000",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "recours_ars_pct",
+            "dataType": "double",
+            "sourceColumn": "recours_ars_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q1_departements_2024_2025",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q1_departements_2024_2025\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"dep\", type text}, {\"region\", type text}, {\"code_entite\", type text}, {\"activations\", Int64.Type}, {\"a_6_17\", Int64.Type}, {\"a_6_17_ars\", Int64.Type}, {\"pop_6_13\", type number}, {\"pop_14_17\", type number}, {\"nom_dep\", type text}, {\"foyers\", type number}, {\"enfants_estimes\", type number}, {\"penetration_6_17_pour_1000\", type number}, {\"recours_ars_pct\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q2_federations_saisons",
+        "columns": [
+          {
+            "name": "saison",
+            "dataType": "string",
+            "sourceColumn": "saison",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "federation_court",
+            "dataType": "string",
+            "sourceColumn": "federation_court",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "code_fede",
+            "dataType": "string",
+            "sourceColumn": "code_fede",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "activations",
+            "dataType": "int64",
+            "sourceColumn": "activations",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q2_federations_saisons",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q2_federations_saisons\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"saison\", type text}, {\"federation_court\", type text}, {\"code_fede\", type text}, {\"activations\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q2_poids_pass_licences_2023",
+        "columns": [
+          {
+            "name": "code_fede",
+            "dataType": "string",
+            "sourceColumn": "code_fede",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "federation_court",
+            "dataType": "string",
+            "sourceColumn": "federation_court",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "pass_2022_2023",
+            "dataType": "int64",
+            "sourceColumn": "pass_2022_2023",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "pass_filles_2022_2023",
+            "dataType": "int64",
+            "sourceColumn": "pass_filles_2022_2023",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "licences_5_19_2023",
+            "dataType": "double",
+            "sourceColumn": "licences_5_19_2023",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "licences_f_5_19_2023",
+            "dataType": "double",
+            "sourceColumn": "licences_f_5_19_2023",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "licences_2023",
+            "dataType": "double",
+            "sourceColumn": "licences_2023",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "poids_pass_pct",
+            "dataType": "double",
+            "sourceColumn": "poids_pass_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "part_filles_pass_pct",
+            "dataType": "double",
+            "sourceColumn": "part_filles_pass_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "part_filles_licences_pct",
+            "dataType": "double",
+            "sourceColumn": "part_filles_licences_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q2_poids_pass_licences_2023",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q2_poids_pass_licences_2023\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"code_fede\", type text}, {\"federation_court\", type text}, {\"pass_2022_2023\", Int64.Type}, {\"pass_filles_2022_2023\", Int64.Type}, {\"licences_5_19_2023\", type number}, {\"licences_f_5_19_2023\", type number}, {\"licences_2023\", type number}, {\"poids_pass_pct\", type number}, {\"part_filles_pass_pct\", type number}, {\"part_filles_licences_pct\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q3_age_sexe",
+        "columns": [
+          {
+            "name": "saison",
+            "dataType": "string",
+            "sourceColumn": "saison",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "age",
+            "dataType": "int64",
+            "sourceColumn": "age",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "sexe",
+            "dataType": "string",
+            "sourceColumn": "sexe",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "activations",
+            "dataType": "int64",
+            "sourceColumn": "activations",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q3_age_sexe",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q3_age_sexe\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"saison\", type text}, {\"age\", Int64.Type}, {\"sexe\", type text}, {\"activations\", Int64.Type}}, \"en-US\"),",
+                "    Sexe = Table.ReplaceValue(Table.ReplaceValue(Types, \"F\", \"Filles\", Replacer.ReplaceValue, {\"sexe\"}), \"M\", \"Garçons\", Replacer.ReplaceValue, {\"sexe\"})",
+                "in",
+                "    Sexe"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q4_jours",
+        "columns": [
+          {
+            "name": "saison",
+            "dataType": "string",
+            "sourceColumn": "saison",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "date_activation",
+            "dataType": "dateTime",
+            "sourceColumn": "date_activation",
+            "summarizeBy": "none",
+            "formatString": "dd/MM/yyyy"
+          },
+          {
+            "name": "activations",
+            "dataType": "int64",
+            "sourceColumn": "activations",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q4_jours",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q4_jours\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"saison\", type text}, {\"date_activation\", type date}, {\"activations\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q4_federations_avant_apres_jo",
+        "columns": [
+          {
+            "name": "federation_court",
+            "dataType": "string",
+            "sourceColumn": "federation_court",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "code_fede",
+            "dataType": "string",
+            "sourceColumn": "code_fede",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "s2023_2024",
+            "dataType": "double",
+            "sourceColumn": "s2023_2024",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "s2024_2025",
+            "dataType": "int64",
+            "sourceColumn": "s2024_2025",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "evolution_pct",
+            "dataType": "double",
+            "sourceColumn": "evolution_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q4_federations_avant_apres_jo",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q4_federations_avant_apres_jo\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"federation_court\", type text}, {\"code_fede\", type text}, {\"s2023_2024\", type number}, {\"s2024_2025\", Int64.Type}, {\"evolution_pct\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q4_licences_qpv_2019_2023",
+        "columns": [
+          {
+            "name": "millesime",
+            "dataType": "string",
+            "sourceColumn": "millesime",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "commune_avec_qpv",
+            "dataType": "boolean",
+            "sourceColumn": "commune_avec_qpv",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "licences_5_19",
+            "dataType": "int64",
+            "sourceColumn": "licences_5_19",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "licences",
+            "dataType": "int64",
+            "sourceColumn": "licences",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "zone",
+            "dataType": "string",
+            "sourceColumn": "zone",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q4_licences_qpv_2019_2023",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q4_licences_qpv_2019_2023\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"millesime\", type text}, {\"commune_avec_qpv\", type logical}, {\"licences_5_19\", Int64.Type}, {\"licences\", Int64.Type}}, \"en-US\"),",
+                "    Zone = Table.AddColumn(Types, \"zone\", each if [commune_avec_qpv] then \"Communes avec QPV\" else \"Communes sans QPV\", type text)",
+                "in",
+                "    Zone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q5_reforme_departements",
+        "columns": [
+          {
+            "name": "dep",
+            "dataType": "string",
+            "sourceColumn": "dep",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region",
+            "dataType": "string",
+            "sourceColumn": "region",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "code_entite",
+            "dataType": "string",
+            "sourceColumn": "code_entite",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "activations",
+            "dataType": "int64",
+            "sourceColumn": "activations",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "exclus_6_13",
+            "dataType": "int64",
+            "sourceColumn": "exclus_6_13",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "part_exclus_pct",
+            "dataType": "double",
+            "sourceColumn": "part_exclus_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q5_reforme_departements",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q5_reforme_departements\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"dep\", type text}, {\"region\", type text}, {\"code_entite\", type text}, {\"activations\", Int64.Type}, {\"exclus_6_13\", Int64.Type}, {\"part_exclus_pct\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q5_reforme_federations",
+        "columns": [
+          {
+            "name": "federation_court",
+            "dataType": "string",
+            "sourceColumn": "federation_court",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "activations",
+            "dataType": "int64",
+            "sourceColumn": "activations",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "exclus_6_13",
+            "dataType": "int64",
+            "sourceColumn": "exclus_6_13",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "part_exclus_pct",
+            "dataType": "double",
+            "sourceColumn": "part_exclus_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q5_reforme_federations",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q5_reforme_federations\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"federation_court\", type text}, {\"activations\", Int64.Type}, {\"exclus_6_13\", Int64.Type}, {\"part_exclus_pct\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "coherence_par_entite",
+        "columns": [
+          {
+            "name": "saison",
+            "dataType": "string",
+            "sourceColumn": "saison",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "code_entite",
+            "dataType": "string",
+            "sourceColumn": "code_entite",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "activations",
+            "dataType": "int64",
+            "sourceColumn": "activations",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R1",
+            "dataType": "int64",
+            "sourceColumn": "R1",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R2",
+            "dataType": "int64",
+            "sourceColumn": "R2",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R3",
+            "dataType": "int64",
+            "sourceColumn": "R3",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R4",
+            "dataType": "int64",
+            "sourceColumn": "R4",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R5",
+            "dataType": "int64",
+            "sourceColumn": "R5",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R6",
+            "dataType": "int64",
+            "sourceColumn": "R6",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "au_moins_une",
+            "dataType": "int64",
+            "sourceColumn": "au_moins_une",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "taux_anomalies_pct",
+            "dataType": "double",
+            "sourceColumn": "taux_anomalies_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "taux_r1_r4_pct",
+            "dataType": "double",
+            "sourceColumn": "taux_r1_r4_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "coherence_par_entite",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_coherence_par_entite\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"saison\", type text}, {\"code_entite\", type text}, {\"activations\", Int64.Type}, {\"R1\", Int64.Type}, {\"R2\", Int64.Type}, {\"R3\", Int64.Type}, {\"R4\", Int64.Type}, {\"R5\", Int64.Type}, {\"R6\", Int64.Type}, {\"au_moins_une\", Int64.Type}, {\"taux_anomalies_pct\", type number}, {\"taux_r1_r4_pct\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q6_profils_departements",
+        "columns": [
+          {
+            "name": "dep",
+            "dataType": "string",
+            "sourceColumn": "dep",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region",
+            "dataType": "string",
+            "sourceColumn": "region",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "licences_2023",
+            "dataType": "int64",
+            "sourceColumn": "licences_2023",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "femmes_2023",
+            "dataType": "int64",
+            "sourceColumn": "femmes_2023",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "lic_jeunes_2023",
+            "dataType": "int64",
+            "sourceColumn": "lic_jeunes_2023",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "lic_jeunes_2019",
+            "dataType": "double",
+            "sourceColumn": "lic_jeunes_2019",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "clubs_2023",
+            "dataType": "int64",
+            "sourceColumn": "clubs_2023",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "pop_totale",
+            "dataType": "double",
+            "sourceColumn": "pop_totale",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "pop_5_19",
+            "dataType": "double",
+            "sourceColumn": "pop_5_19",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "pop_6_17",
+            "dataType": "double",
+            "sourceColumn": "pop_6_17",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "activations_2024",
+            "dataType": "double",
+            "sourceColumn": "activations_2024",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "a_6_17",
+            "dataType": "double",
+            "sourceColumn": "a_6_17",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "a_6_17_ars",
+            "dataType": "double",
+            "sourceColumn": "a_6_17_ars",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "filles_2024",
+            "dataType": "double",
+            "sourceColumn": "filles_2024",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "enfants_estimes",
+            "dataType": "double",
+            "sourceColumn": "enfants_estimes",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "nom_dep",
+            "dataType": "string",
+            "sourceColumn": "nom_dep",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "code_entite",
+            "dataType": "string",
+            "sourceColumn": "code_entite",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "licences_pour_1000_hab",
+            "dataType": "double",
+            "sourceColumn": "licences_pour_1000_hab",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "part_femmes_licences_pct",
+            "dataType": "double",
+            "sourceColumn": "part_femmes_licences_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "lic_jeunes_pour_100_jeunes",
+            "dataType": "double",
+            "sourceColumn": "lic_jeunes_pour_100_jeunes",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "evol_lic_jeunes_2019_2023_pct",
+            "dataType": "double",
+            "sourceColumn": "evol_lic_jeunes_2019_2023_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "clubs_pour_10000_jeunes",
+            "dataType": "double",
+            "sourceColumn": "clubs_pour_10000_jeunes",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "penetration_pour_1000",
+            "dataType": "double",
+            "sourceColumn": "penetration_pour_1000",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "recours_ars_pct",
+            "dataType": "double",
+            "sourceColumn": "recours_ars_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "non_couverts",
+            "dataType": "double",
+            "sourceColumn": "non_couverts",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "part_filles_pass_pct",
+            "dataType": "double",
+            "sourceColumn": "part_filles_pass_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "profil",
+            "dataType": "string",
+            "sourceColumn": "profil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "lieu",
+            "dataType": "string",
+            "sourceColumn": "lieu",
+            "summarizeBy": "none",
+            "dataCategory": "Place"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q6_profils_departements",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q6_profils_departements\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"dep\", type text}, {\"region\", type text}, {\"licences_2023\", Int64.Type}, {\"femmes_2023\", Int64.Type}, {\"lic_jeunes_2023\", Int64.Type}, {\"lic_jeunes_2019\", type number}, {\"clubs_2023\", Int64.Type}, {\"pop_totale\", type number}, {\"pop_5_19\", type number}, {\"pop_6_17\", type number}, {\"activations_2024\", type number}, {\"a_6_17\", type number}, {\"a_6_17_ars\", type number}, {\"filles_2024\", type number}, {\"enfants_estimes\", type number}, {\"nom_dep\", type text}, {\"code_entite\", type text}, {\"licences_pour_1000_hab\", type number}, {\"part_femmes_licences_pct\", type number}, {\"lic_jeunes_pour_100_jeunes\", type number}, {\"evol_lic_jeunes_2019_2023_pct\", type number}, {\"clubs_pour_10000_jeunes\", type number}, {\"penetration_pour_1000\", type number}, {\"recours_ars_pct\", type number}, {\"non_couverts\", type number}, {\"part_filles_pass_pct\", type number}, {\"profil\", type text}, {\"lieu\", type text}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q7_federations_croissance",
+        "columns": [
+          {
+            "name": "code_fede",
+            "dataType": "string",
+            "sourceColumn": "code_fede",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "federation_court",
+            "dataType": "string",
+            "sourceColumn": "federation_court",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "lic_jeunes_2019",
+            "dataType": "int64",
+            "sourceColumn": "lic_jeunes_2019",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "lic_jeunes_2023",
+            "dataType": "double",
+            "sourceColumn": "lic_jeunes_2023",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "part_filles_2019_pct",
+            "dataType": "double",
+            "sourceColumn": "part_filles_2019_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "part_filles_2023_pct",
+            "dataType": "double",
+            "sourceColumn": "part_filles_2023_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "pass_2022_2023",
+            "dataType": "int64",
+            "sourceColumn": "pass_2022_2023",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "evol_lic_jeunes_pct",
+            "dataType": "double",
+            "sourceColumn": "evol_lic_jeunes_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "poids_pass_pct",
+            "dataType": "double",
+            "sourceColumn": "poids_pass_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "groupe_poids",
+            "dataType": "string",
+            "sourceColumn": "groupe_poids",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q7_federations_croissance",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q7_federations_croissance\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"code_fede\", type text}, {\"federation_court\", type text}, {\"lic_jeunes_2019\", Int64.Type}, {\"lic_jeunes_2023\", type number}, {\"part_filles_2019_pct\", type number}, {\"part_filles_2023_pct\", type number}, {\"pass_2022_2023\", Int64.Type}, {\"evol_lic_jeunes_pct\", type number}, {\"poids_pass_pct\", type number}, {\"groupe_poids\", type text}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q8_kri_mensuel",
+        "columns": [
+          {
+            "name": "code_entite",
+            "dataType": "string",
+            "sourceColumn": "code_entite",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "mois",
+            "dataType": "string",
+            "sourceColumn": "mois",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "activations",
+            "dataType": "int64",
+            "sourceColumn": "activations",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "alertes_r1_r4",
+            "dataType": "int64",
+            "sourceColumn": "alertes_r1_r4",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "signaux_r5_r6",
+            "dataType": "int64",
+            "sourceColumn": "signaux_r5_r6",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "tardives_r2",
+            "dataType": "int64",
+            "sourceColumn": "tardives_r2",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "taux_r1_r4_pct",
+            "dataType": "double",
+            "sourceColumn": "taux_r1_r4_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "taux_r5_r6_pct",
+            "dataType": "double",
+            "sourceColumn": "taux_r5_r6_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "statut",
+            "dataType": "string",
+            "sourceColumn": "statut",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "date_mois",
+            "dataType": "dateTime",
+            "sourceColumn": "date_mois",
+            "summarizeBy": "none",
+            "formatString": "dd/MM/yyyy"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q8_kri_mensuel",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q8_kri_mensuel\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"code_entite\", type text}, {\"mois\", type text}, {\"activations\", Int64.Type}, {\"alertes_r1_r4\", Int64.Type}, {\"signaux_r5_r6\", Int64.Type}, {\"tardives_r2\", Int64.Type}, {\"taux_r1_r4_pct\", type number}, {\"taux_r5_r6_pct\", type number}, {\"statut\", type text}, {\"date_mois\", type date}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q8_communes_a_controler",
+        "columns": [
+          {
+            "name": "code_commune",
+            "dataType": "string",
+            "sourceColumn": "code_commune",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "commune",
+            "dataType": "string",
+            "sourceColumn": "commune",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dep",
+            "dataType": "string",
+            "sourceColumn": "dep",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "code_entite",
+            "dataType": "string",
+            "sourceColumn": "code_entite",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "activations",
+            "dataType": "int64",
+            "sourceColumn": "activations",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R1",
+            "dataType": "int64",
+            "sourceColumn": "R1",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R2",
+            "dataType": "int64",
+            "sourceColumn": "R2",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R3",
+            "dataType": "int64",
+            "sourceColumn": "R3",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R4",
+            "dataType": "int64",
+            "sourceColumn": "R4",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R5",
+            "dataType": "int64",
+            "sourceColumn": "R5",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R6",
+            "dataType": "int64",
+            "sourceColumn": "R6",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "alertes_r1_r4",
+            "dataType": "int64",
+            "sourceColumn": "alertes_r1_r4",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "pop_6_17",
+            "dataType": "double",
+            "sourceColumn": "pop_6_17",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "taux_r1_r4_pct",
+            "dataType": "double",
+            "sourceColumn": "taux_r1_r4_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "pass_pour_100_jeunes",
+            "dataType": "double",
+            "sourceColumn": "pass_pour_100_jeunes",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "rang",
+            "dataType": "int64",
+            "sourceColumn": "rang",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q8_communes_a_controler",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q8_communes_a_controler\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"code_commune\", type text}, {\"commune\", type text}, {\"dep\", type text}, {\"code_entite\", type text}, {\"activations\", Int64.Type}, {\"R1\", Int64.Type}, {\"R2\", Int64.Type}, {\"R3\", Int64.Type}, {\"R4\", Int64.Type}, {\"R5\", Int64.Type}, {\"R6\", Int64.Type}, {\"alertes_r1_r4\", Int64.Type}, {\"pop_6_17\", type number}, {\"taux_r1_r4_pct\", type number}, {\"pass_pour_100_jeunes\", type number}, {\"rang\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "anomalies_par_mois",
+        "columns": [
+          {
+            "name": "code_entite",
+            "dataType": "string",
+            "sourceColumn": "code_entite",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "scenario",
+            "dataType": "string",
+            "sourceColumn": "scenario",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "mois",
+            "dataType": "string",
+            "sourceColumn": "mois",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nb_alertes",
+            "dataType": "int64",
+            "sourceColumn": "nb_alertes",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "anomalies_par_mois",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_anomalies_par_mois\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"code_entite\", type text}, {\"scenario\", type text}, {\"mois\", type text}, {\"nb_alertes\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q9_journal_nettoyage",
+        "columns": [
+          {
+            "name": "source",
+            "dataType": "string",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "regle",
+            "dataType": "string",
+            "sourceColumn": "regle",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "lignes",
+            "dataType": "int64",
+            "sourceColumn": "lignes",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "detail",
+            "dataType": "string",
+            "sourceColumn": "detail",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q9_journal_nettoyage",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q9_journal_nettoyage\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"source\", type text}, {\"regle\", type text}, {\"lignes\", Int64.Type}, {\"detail\", type text}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "q9_banc_essai",
+        "columns": [
+          {
+            "name": "outil",
+            "dataType": "string",
+            "sourceColumn": "outil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "format",
+            "dataType": "string",
+            "sourceColumn": "format",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "secondes",
+            "dataType": "double",
+            "sourceColumn": "secondes",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "lignes_resultat",
+            "dataType": "int64",
+            "sourceColumn": "lignes_resultat",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "essai",
+            "dataType": "string",
+            "sourceColumn": "essai",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "q9_banc_essai",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"pbi_q9_banc_essai\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"outil\", type text}, {\"format\", type text}, {\"secondes\", type number}, {\"lignes_resultat\", Int64.Type}}, \"en-US\"),",
+                "    Essai = Table.AddColumn(Types, \"essai\", each [outil] & \" + \" & [format], type text)",
+                "in",
+                "    Essai"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "ml_communes",
+        "columns": [
+          {
+            "name": "code_commune",
+            "dataType": "string",
+            "sourceColumn": "code_commune",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "libelle_commune",
+            "dataType": "string",
+            "sourceColumn": "libelle_commune",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dep",
+            "dataType": "string",
+            "sourceColumn": "dep",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "pop_6_17",
+            "dataType": "double",
+            "sourceColumn": "pop_6_17",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "pass_2024",
+            "dataType": "int64",
+            "sourceColumn": "pass_2024",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "pass_pour_1000",
+            "dataType": "double",
+            "sourceColumn": "pass_pour_1000",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "licences_pour_100",
+            "dataType": "double",
+            "sourceColumn": "licences_pour_100",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "clubs_pour_1000",
+            "dataType": "double",
+            "sourceColumn": "clubs_pour_1000",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "part_filles_pass",
+            "dataType": "double",
+            "sourceColumn": "part_filles_pass",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "taux_ars_dep",
+            "dataType": "double",
+            "sourceColumn": "taux_ars_dep",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "evolution_pass",
+            "dataType": "double",
+            "sourceColumn": "evolution_pass",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "a_qpv",
+            "dataType": "int64",
+            "sourceColumn": "a_qpv",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "cluster_kmeans",
+            "dataType": "int64",
+            "sourceColumn": "cluster_kmeans",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "profil",
+            "dataType": "string",
+            "sourceColumn": "profil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "atypique_dbscan",
+            "dataType": "int64",
+            "sourceColumn": "atypique_dbscan",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "pass_attendus_rf",
+            "dataType": "double",
+            "sourceColumn": "pass_attendus_rf",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "ecart_rf",
+            "dataType": "double",
+            "sourceColumn": "ecart_rf",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "ecart_rf_pct",
+            "dataType": "double",
+            "sourceColumn": "ecart_rf_pct",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "ml_communes",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"ml_communes\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"code_commune\", type text}, {\"libelle_commune\", type text}, {\"dep\", type text}, {\"pop_6_17\", type number}, {\"pass_2024\", Int64.Type}, {\"pass_pour_1000\", type number}, {\"licences_pour_100\", type number}, {\"clubs_pour_1000\", type number}, {\"part_filles_pass\", type number}, {\"taux_ars_dep\", type number}, {\"evolution_pass\", type number}, {\"a_qpv\", Int64.Type}, {\"cluster_kmeans\", Int64.Type}, {\"profil\", type text}, {\"atypique_dbscan\", Int64.Type}, {\"pass_attendus_rf\", type number}, {\"ecart_rf\", type number}, {\"ecart_rf_pct\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "ml_profils_kmeans",
+        "columns": [
+          {
+            "name": "profil",
+            "dataType": "string",
+            "sourceColumn": "profil",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "communes",
+            "dataType": "int64",
+            "sourceColumn": "communes",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "jeunes_6_17",
+            "dataType": "double",
+            "sourceColumn": "jeunes_6_17",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "pass_pour_1000",
+            "dataType": "double",
+            "sourceColumn": "pass_pour_1000",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "licences_pour_100",
+            "dataType": "double",
+            "sourceColumn": "licences_pour_100",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "clubs_pour_1000",
+            "dataType": "double",
+            "sourceColumn": "clubs_pour_1000",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "part_filles_pass",
+            "dataType": "double",
+            "sourceColumn": "part_filles_pass",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "taux_ars_dep",
+            "dataType": "double",
+            "sourceColumn": "taux_ars_dep",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "evolution_pass",
+            "dataType": "double",
+            "sourceColumn": "evolution_pass",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "ml_profils_kmeans",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"ml_profils_kmeans\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"profil\", type text}, {\"communes\", Int64.Type}, {\"jeunes_6_17\", type number}, {\"pass_pour_1000\", type number}, {\"licences_pour_100\", type number}, {\"clubs_pour_1000\", type number}, {\"part_filles_pass\", type number}, {\"taux_ars_dep\", type number}, {\"evolution_pass\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "ml_regression_performance",
+        "columns": [
+          {
+            "name": "modele",
+            "dataType": "string",
+            "sourceColumn": "modele",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MAE",
+            "dataType": "double",
+            "sourceColumn": "MAE",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "R2",
+            "dataType": "double",
+            "sourceColumn": "R2",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "ml_regression_performance",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"ml_regression_performance\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"modele\", type text}, {\"MAE\", type number}, {\"R2\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "ml_regression_variables",
+        "columns": [
+          {
+            "name": "variable",
+            "dataType": "string",
+            "sourceColumn": "variable",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "coefficient_standardise",
+            "dataType": "double",
+            "sourceColumn": "coefficient_standardise",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "importance_rf",
+            "dataType": "double",
+            "sourceColumn": "importance_rf",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "libelle",
+            "dataType": "string",
+            "sourceColumn": "libelle",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "ml_regression_variables",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"ml_regression_variables\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"variable\", type text}, {\"coefficient_standardise\", type number}, {\"importance_rf\", type number}, {\"libelle\", type text}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "ml_kmeans_choix_k",
+        "columns": [
+          {
+            "name": "k",
+            "dataType": "int64",
+            "sourceColumn": "k",
+            "summarizeBy": "sum",
+            "formatString": "#,0"
+          },
+          {
+            "name": "inertie",
+            "dataType": "double",
+            "sourceColumn": "inertie",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "silhouette",
+            "dataType": "double",
+            "sourceColumn": "silhouette",
+            "summarizeBy": "sum",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "ml_kmeans_choix_k",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = MySQL.Database(Serveur, Base, [ReturnSingleDatabase = true]),",
+                "    Donnees = Source{[Schema = Base, Item = \"ml_kmeans_choix_k\"]}[Data],",
+                "    Types = Table.TransformColumnTypes(Donnees, {{\"k\", Int64.Type}, {\"inertie\", type number}, {\"silhouette\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_saison",
+        "columns": [
+          {
+            "name": "saison",
+            "dataType": "string",
+            "sourceColumn": "saison",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_saison",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [saison = text], {{\"2022-2023\"}, {\"2023-2024\"}, {\"2024-2025\"}})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ],
+        "description": "Les trois saisons Pass'Sport ouvertes en open data"
+      },
+      {
+        "name": "dim_entite",
+        "columns": [
+          {
+            "name": "code_entite",
+            "dataType": "string",
+            "sourceColumn": "code_entite",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "entite",
+            "dataType": "string",
+            "sourceColumn": "entite",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_entite",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [code_entite = text, entite = text], {{\"AC\", \"Administration centrale (autres régions)\"}, {\"ARA\", \"DRAJES Auvergne-Rhône-Alpes\"}, {\"IDF\", \"DRAJES Île-de-France\"}, {\"NAQ\", \"DRAJES Nouvelle-Aquitaine\"}, {\"OCC\", \"DRAJES Occitanie\"}, {\"PAC\", \"DRAJES Provence-Alpes-Côte d'Azur\"}})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ],
+        "description": "Les 6 entités du projet final : administration centrale et 5 DRAJES"
+      },
+      {
+        "name": "dim_departement",
+        "columns": [
+          {
+            "name": "dep",
+            "dataType": "string",
+            "sourceColumn": "dep",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nom_dep",
+            "dataType": "string",
+            "sourceColumn": "nom_dep",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "lieu",
+            "dataType": "string",
+            "sourceColumn": "lieu",
+            "summarizeBy": "none",
+            "dataCategory": "Place"
+          },
+          {
+            "name": "region",
+            "dataType": "string",
+            "sourceColumn": "region",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "code_entite",
+            "dataType": "string",
+            "sourceColumn": "code_entite",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_departement",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Table.SelectColumns(q6_profils_departements, {\"dep\", \"nom_dep\", \"lieu\", \"region\", \"code_entite\"})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ],
+        "description": "Un département par ligne, avec sa région et son entité"
+      },
+      {
+        "name": "_Mesures",
+        "description": "Toutes les mesures du rapport, rangées par question",
+        "columns": [
+          {
+            "name": "Colonne",
+            "dataType": "string",
+            "sourceColumn": "Colonne",
+            "isHidden": true,
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Mesures",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [Colonne = text], {})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Activations",
+            "expression": "SUM ( q1_saisons[activations] )",
+            "formatString": "#,0",
+            "displayFolder": "Q1"
+          },
+          {
+            "name": "Activations 6-13 ans",
+            "expression": "SUM ( q1_saisons[a_6_13] )",
+            "formatString": "#,0",
+            "displayFolder": "Q1"
+          },
+          {
+            "name": "Activations 14-17 ans",
+            "expression": "SUM ( q1_saisons[a_14_17] )",
+            "formatString": "#,0",
+            "displayFolder": "Q1"
+          },
+          {
+            "name": "Activations 18-30 ans",
+            "expression": "SUM ( q1_saisons[a_18_30] )",
+            "formatString": "#,0",
+            "displayFolder": "Q1"
+          },
+          {
+            "name": "Activations (M)",
+            "expression": "[Activations] / 1000000",
+            "formatString": "0.00",
+            "displayFolder": "Q1"
+          },
+          {
+            "name": "Part filles %",
+            "expression": "DIVIDE ( SUM ( q1_saisons[filles] ), [Activations] ) * 100",
+            "formatString": "0.0",
+            "displayFolder": "Q1"
+          },
+          {
+            "name": "Pénétration ‰",
+            "expression": "DIVIDE ( SUM ( q1_departements_2024_2025[a_6_17] ), SUM ( q1_departements_2024_2025[pop_6_13] ) + SUM ( q1_departements_2024_2025[pop_14_17] ) ) * 1000",
+            "formatString": "0",
+            "displayFolder": "Q1"
+          },
+          {
+            "name": "Recours estimé %",
+            "expression": "DIVIDE ( SUMX ( FILTER ( q1_departements_2024_2025, NOT ISBLANK ( q1_departements_2024_2025[enfants_estimes] ) ), q1_departements_2024_2025[a_6_17_ars] ), SUM ( q1_departements_2024_2025[enfants_estimes] ) ) * 100",
+            "formatString": "0.0",
+            "displayFolder": "Q1"
+          },
+          {
+            "name": "Activations par jour",
+            "expression": "SUM ( q4_jours[activations] )",
+            "formatString": "#,0",
+            "displayFolder": "Q4"
+          },
+          {
+            "name": "Activations fédération",
+            "expression": "SUM ( q2_federations_saisons[activations] )",
+            "formatString": "#,0",
+            "displayFolder": "Q2"
+          },
+          {
+            "name": "Pass 2022-2023",
+            "expression": "SUM ( q2_poids_pass_licences_2023[pass_2022_2023] )",
+            "formatString": "#,0",
+            "displayFolder": "Q2"
+          },
+          {
+            "name": "Pass pour 100 licences jeunes",
+            "expression": "DIVIDE ( SUM ( q2_poids_pass_licences_2023[pass_2022_2023] ), SUM ( q2_poids_pass_licences_2023[licences_5_19_2023] ) ) * 100",
+            "formatString": "0.0",
+            "displayFolder": "Q2"
+          },
+          {
+            "name": "Part filles licences %",
+            "expression": "DIVIDE ( SUM ( q2_poids_pass_licences_2023[licences_f_5_19_2023] ), SUM ( q2_poids_pass_licences_2023[licences_5_19_2023] ) ) * 100",
+            "formatString": "0.0",
+            "displayFolder": "Q3"
+          },
+          {
+            "name": "Part filles pass %",
+            "expression": "DIVIDE ( SUM ( q2_poids_pass_licences_2023[pass_filles_2022_2023] ), SUM ( q2_poids_pass_licences_2023[pass_2022_2023] ) ) * 100",
+            "formatString": "0.0",
+            "displayFolder": "Q3"
+          },
+          {
+            "name": "Activations par âge",
+            "expression": "SUM ( q3_age_sexe[activations] )",
+            "formatString": "#,0",
+            "displayFolder": "Q3"
+          },
+          {
+            "name": "Activations 2024-2025 (JO)",
+            "expression": "SUM ( q4_federations_avant_apres_jo[s2024_2025] )",
+            "formatString": "#,0",
+            "displayFolder": "Q4"
+          },
+          {
+            "name": "Évolution après les JO %",
+            "expression": "DIVIDE ( SUM ( q4_federations_avant_apres_jo[s2024_2025] ) - SUM ( q4_federations_avant_apres_jo[s2023_2024] ), SUM ( q4_federations_avant_apres_jo[s2023_2024] ) ) * 100",
+            "formatString": "0.0",
+            "displayFolder": "Q4"
+          },
+          {
+            "name": "Licences jeunes (QPV)",
+            "expression": "SUM ( q4_licences_qpv_2019_2023[licences_5_19] )",
+            "formatString": "#,0",
+            "displayFolder": "Q4"
+          },
+          {
+            "name": "Pass perdus réforme",
+            "expression": "SUM ( q5_reforme_departements[exclus_6_13] )",
+            "formatString": "#,0",
+            "displayFolder": "Q5"
+          },
+          {
+            "name": "Pass perdus réforme (M)",
+            "expression": "[Pass perdus réforme] / 1000000",
+            "formatString": "0.00",
+            "displayFolder": "Q5"
+          },
+          {
+            "name": "Part perdue réforme %",
+            "expression": "DIVIDE ( [Pass perdus réforme], SUM ( q5_reforme_departements[activations] ) ) * 100",
+            "formatString": "0.0",
+            "displayFolder": "Q5"
+          },
+          {
+            "name": "Activations fédération 2024-2025",
+            "expression": "SUM ( q5_reforme_federations[activations] )",
+            "formatString": "#,0",
+            "displayFolder": "Q5"
+          },
+          {
+            "name": "Part perdue par fédération %",
+            "expression": "DIVIDE ( SUM ( q5_reforme_federations[exclus_6_13] ), SUM ( q5_reforme_federations[activations] ) ) * 100",
+            "formatString": "0.0",
+            "displayFolder": "Q5"
+          },
+          {
+            "name": "Recours départemental %",
+            "expression": "DIVIDE ( SUM ( q6_profils_departements[a_6_17_ars] ), SUM ( q6_profils_departements[enfants_estimes] ) ) * 100",
+            "formatString": "0.0",
+            "displayFolder": "Q6"
+          },
+          {
+            "name": "Clubs pour 10 000 jeunes",
+            "expression": "DIVIDE ( SUM ( q6_profils_departements[clubs_2023] ), SUM ( q6_profils_departements[pop_5_19] ) ) * 10000",
+            "formatString": "0",
+            "displayFolder": "Q6"
+          },
+          {
+            "name": "Licences pour 1 000 hab.",
+            "expression": "DIVIDE ( SUM ( q6_profils_departements[licences_2023] ), SUM ( q6_profils_departements[pop_totale] ) ) * 1000",
+            "formatString": "0",
+            "displayFolder": "Q6"
+          },
+          {
+            "name": "Jeunes éligibles non couverts",
+            "expression": "SUM ( q6_profils_departements[non_couverts] )",
+            "formatString": "#,0",
+            "displayFolder": "Q6"
+          },
+          {
+            "name": "Départements prioritaires",
+            "expression": "CALCULATE ( COUNTROWS ( q6_profils_departements ), LEFT ( q6_profils_departements[profil], 2 ) = \"1.\" ) + 0",
+            "formatString": "0",
+            "displayFolder": "Q6"
+          },
+          {
+            "name": "Non couverts en zone prioritaire",
+            "expression": "CALCULATE ( [Jeunes éligibles non couverts], LEFT ( q6_profils_departements[profil], 2 ) = \"1.\" )",
+            "formatString": "#,0",
+            "displayFolder": "Q6"
+          },
+          {
+            "name": "Licences jeunes 2023",
+            "expression": "SUM ( q7_federations_croissance[lic_jeunes_2023] )",
+            "formatString": "#,0",
+            "displayFolder": "Q7"
+          },
+          {
+            "name": "Évolution licences jeunes 2019-2023 %",
+            "expression": "DIVIDE ( SUM ( q7_federations_croissance[lic_jeunes_2023] ), SUM ( q7_federations_croissance[lic_jeunes_2019] ) ) * 100 - 100",
+            "formatString": "0.0",
+            "displayFolder": "Q7"
+          },
+          {
+            "name": "Poids du pass dans la fédération %",
+            "expression": "DIVIDE ( SUM ( q7_federations_croissance[pass_2022_2023] ), SUM ( q7_federations_croissance[lic_jeunes_2023] ) ) * 100",
+            "formatString": "0.0",
+            "displayFolder": "Q7"
+          },
+          {
+            "name": "Alertes R1 âge",
+            "expression": "SUM ( coherence_par_entite[R1] )",
+            "formatString": "#,0",
+            "displayFolder": "Contrôles"
+          },
+          {
+            "name": "Alertes R2 tardive",
+            "expression": "SUM ( coherence_par_entite[R2] )",
+            "formatString": "#,0",
+            "displayFolder": "Contrôles"
+          },
+          {
+            "name": "Alertes R3 sur-recours",
+            "expression": "SUM ( coherence_par_entite[R3] )",
+            "formatString": "#,0",
+            "displayFolder": "Contrôles"
+          },
+          {
+            "name": "Alertes R4 fédération absente",
+            "expression": "SUM ( coherence_par_entite[R4] )",
+            "formatString": "#,0",
+            "displayFolder": "Contrôles"
+          },
+          {
+            "name": "Taux anomalies R1-R4 %",
+            "expression": "DIVIDE ( [Alertes R1 âge] + [Alertes R2 tardive] + [Alertes R3 sur-recours] + [Alertes R4 fédération absente], SUM ( coherence_par_entite[activations] ) ) * 100",
+            "formatString": "0.00",
+            "displayFolder": "Contrôles"
+          },
+          {
+            "name": "Taux mensuel R1-R4 %",
+            "expression": "DIVIDE ( SUM ( q8_kri_mensuel[alertes_r1_r4] ), SUM ( q8_kri_mensuel[activations] ) ) * 100",
+            "formatString": "0.00",
+            "displayFolder": "Q8"
+          },
+          {
+            "name": "Mois au rouge",
+            "expression": "CALCULATE ( COUNTROWS ( q8_kri_mensuel ), q8_kri_mensuel[statut] = \"Rouge\" ) + 0",
+            "formatString": "0",
+            "displayFolder": "Q8"
+          },
+          {
+            "name": "Mois à l'orange",
+            "expression": "CALCULATE ( COUNTROWS ( q8_kri_mensuel ), q8_kri_mensuel[statut] = \"Orange\" ) + 0",
+            "formatString": "0",
+            "displayFolder": "Q8"
+          },
+          {
+            "name": "Alertes transmises au projet final",
+            "expression": "SUM ( anomalies_par_mois[nb_alertes] )",
+            "formatString": "#,0",
+            "displayFolder": "Q8"
+          },
+          {
+            "name": "Secondes",
+            "expression": "SUM ( q9_banc_essai[secondes] )",
+            "formatString": "0.0",
+            "displayFolder": "Méthode"
+          },
+          {
+            "name": "Communes analysées (ML)",
+            "expression": "COUNTROWS ( ml_communes )",
+            "formatString": "#,0",
+            "displayFolder": "ML"
+          },
+          {
+            "name": "Communes atypiques (DBSCAN)",
+            "expression": "SUM ( ml_communes[atypique_dbscan] )",
+            "formatString": "#,0",
+            "displayFolder": "ML"
+          },
+          {
+            "name": "R² forêt aléatoire",
+            "expression": "CALCULATE ( MAX ( ml_regression_performance[R2] ), ml_regression_performance[modele] = \"Forêt aléatoire\" )",
+            "formatString": "0.00",
+            "displayFolder": "ML"
+          },
+          {
+            "name": "Pass manquants (sous la prévision)",
+            "expression": "- SUMX ( FILTER ( ml_communes, ml_communes[ecart_rf] < 0 ), ml_communes[ecart_rf] )",
+            "formatString": "#,0",
+            "displayFolder": "ML"
+          },
+          {
+            "name": "Communes par profil",
+            "expression": "COUNTROWS ( ml_communes )",
+            "formatString": "#,0",
+            "displayFolder": "ML"
+          },
+          {
+            "name": "Pass pour 1 000 jeunes (ML)",
+            "expression": "DIVIDE ( SUM ( ml_communes[pass_2024] ), SUM ( ml_communes[pop_6_17] ) ) * 1000",
+            "formatString": "0",
+            "displayFolder": "ML"
+          },
+          {
+            "name": "Importance (forêt aléatoire)",
+            "expression": "SUM ( ml_regression_variables[importance_rf] )",
+            "formatString": "0.00",
+            "displayFolder": "ML"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "251ec606-9bed-5f94-3a43-18112f7a5801",
+        "fromTable": "q1_saisons",
+        "fromColumn": "saison",
+        "toTable": "dim_saison",
+        "toColumn": "saison"
+      },
+      {
+        "name": "768ba7f4-fb5e-cf3c-1228-4b8ad3607b2d",
+        "fromTable": "q2_federations_saisons",
+        "fromColumn": "saison",
+        "toTable": "dim_saison",
+        "toColumn": "saison"
+      },
+      {
+        "name": "b4e89cea-7c50-3a39-6d04-b386a5e958ae",
+        "fromTable": "q3_age_sexe",
+        "fromColumn": "saison",
+        "toTable": "dim_saison",
+        "toColumn": "saison"
+      },
+      {
+        "name": "fc20f9c0-d827-f886-0333-68e830634130",
+        "fromTable": "q4_jours",
+        "fromColumn": "saison",
+        "toTable": "dim_saison",
+        "toColumn": "saison"
+      },
+      {
+        "name": "e6bbc696-9f39-9ef3-6853-86ac0ec202b6",
+        "fromTable": "coherence_par_entite",
+        "fromColumn": "saison",
+        "toTable": "dim_saison",
+        "toColumn": "saison"
+      },
+      {
+        "name": "f173ee77-60a6-1fcf-cbf5-197edc62a147",
+        "fromTable": "q1_departements_2024_2025",
+        "fromColumn": "dep",
+        "toTable": "dim_departement",
+        "toColumn": "dep"
+      },
+      {
+        "name": "cc3968ae-c588-a0e0-c33c-18231493b2b4",
+        "fromTable": "q5_reforme_departements",
+        "fromColumn": "dep",
+        "toTable": "dim_departement",
+        "toColumn": "dep"
+      },
+      {
+        "name": "5d7a5312-1892-cdc8-50fa-0b3af1eb4efe",
+        "fromTable": "q6_profils_departements",
+        "fromColumn": "dep",
+        "toTable": "dim_departement",
+        "toColumn": "dep"
+      },
+      {
+        "name": "03c61eee-03a4-8fd3-0e72-187fd3ea066c",
+        "fromTable": "dim_departement",
+        "fromColumn": "code_entite",
+        "toTable": "dim_entite",
+        "toColumn": "code_entite"
+      },
+      {
+        "name": "7efaed19-d8b8-ab63-1728-1dbd8eb62559",
+        "fromTable": "coherence_par_entite",
+        "fromColumn": "code_entite",
+        "toTable": "dim_entite",
+        "toColumn": "code_entite"
+      },
+      {
+        "name": "6ec5a456-30a3-b221-03e6-a8d30f3b39e7",
+        "fromTable": "q8_kri_mensuel",
+        "fromColumn": "code_entite",
+        "toTable": "dim_entite",
+        "toColumn": "code_entite"
+      },
+      {
+        "name": "4c2c6ea9-779f-89cb-aeef-50cd9e11479e",
+        "fromTable": "q8_communes_a_controler",
+        "fromColumn": "code_entite",
+        "toTable": "dim_entite",
+        "toColumn": "code_entite"
+      },
+      {
+        "name": "7edc2b70-26b0-6d31-a969-9b4d29c3b7b6",
+        "fromTable": "anomalies_par_mois",
+        "fromColumn": "code_entite",
+        "toTable": "dim_entite",
+        "toColumn": "code_entite"
+      },
+      {
+        "name": "1aa683a1-ae21-6aa1-9373-f87829af38c8",
+        "fromTable": "ml_communes",
+        "fromColumn": "dep",
+        "toTable": "dim_departement",
+        "toColumn": "dep"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "Serveur",
+        "kind": "m",
+        "description": "Serveur MySQL (hôte:port)",
+        "expression": [
+          "\"localhost:3306\" meta [IsParameterQuery = true, Type = \"Text\", IsParameterQueryRequired = true]"
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      },
+      {
+        "name": "Base",
+        "kind": "m",
+        "description": "Base MySQL du projet",
+        "expression": [
+          "\"passsport\" meta [IsParameterQuery = true, Type = \"Text\", IsParameterQueryRequired = true]"
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ]
+  }
+}

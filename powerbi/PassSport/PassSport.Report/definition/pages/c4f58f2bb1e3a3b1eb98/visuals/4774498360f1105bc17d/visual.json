@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "4774498360f1105bc17d",
+  "position": {
+    "x": 40,
+    "y": 1036,
+    "z": 1700,
+    "height": 36,
+    "width": 1840,
+    "tabOrder": 1700
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Méthode et limites : ",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#5F6B6D",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "toutes les données sont ouvertes (Licence Ouverte 2.0) ; calculs reproductibles avec les notebooks Colab et les scripts du dépôt GitHub.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#5F6B6D",
+                      "fontStyle": "italic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

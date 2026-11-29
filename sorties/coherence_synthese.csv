@@ -1,0 +1,11 @@
+﻿regle;activations;taux_pct
+R1 Âge hors règle;1528;0.0400
+R2 Activation tardive;6075;0.1400
+R3 Sur-recours local;387;0.0100
+R4 Fédération absente du département;6682;0.1600
+R5 Pic journalier atypique;223117;5.2500
+R6 Lignes identiques (≥ 5);312770;7.3600
+Au moins une règle;445040;10.4700
+Anomalies réglementaires (R1 à R4);14647;0.3400
+Signaux de saisie groupée (R5 ou R6);431097;10.1400
+Plusieurs règles à la fois;105103;2.4700

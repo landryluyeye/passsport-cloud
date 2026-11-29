@@ -1,0 +1,22 @@
+# Secrets
+.env
+# Données (téléchargées par 01_extraction_api.py, trop lourdes pour GitHub)
+donnees/
+# Environnement Python et fichiers temporaires
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+spark-warehouse/
+metastore_db/
+derby.log
+*.part
+# Générateurs des documents Word et PowerPoint (hors dépôt)
+docs/build/
+# Journaux d exécution
+sorties/log_*.txt
+
+
+old scripts/
+employes_pandas_spark/

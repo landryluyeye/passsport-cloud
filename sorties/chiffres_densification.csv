@@ -1,0 +1,21 @@
+﻿indicateur;valeur;unite
+Médiane départementale du recours ARS;29.2000;%
+Médiane départementale de l'offre;149.2000;clubs pour 10 000 jeunes de 5-19 ans
+Départements « 1. Priorité : peu de clubs, peu de recours »;39.0000;départements
+Départements « 2. Faire connaître le pass »;11.0000;départements
+Départements « 3. Renforcer l'offre de clubs »;11.0000;départements
+Départements « 4. Bien couvert »;39.0000;départements
+Départements « Non classé (données manquantes) »;10.0000;départements
+Jeunes éligibles ARS non couverts, départements prioritaires;2736295.0000;jeunes
+Jeunes éligibles ARS non couverts, France;4257930.0000;jeunes
+Corrélation licences pour 1 000 hab. (dataviz) / pénétration du pass;0.4100;
+Fédérations retenues (≥ 10 000 licences jeunes en 2019);57.0000;fédérations
+Évolution des licences jeunes 2019-2023, fédérations « Pass 10 à 20 % » (21);2.7000;%
+Évolution des licences jeunes 2019-2023, fédérations « Pass < 10 % » (19);9.4000;%
+Évolution des licences jeunes 2019-2023, fédérations « Pass ≥ 20 % des licences jeunes » (17);2.5000;%
+Corrélation poids du pass / évolution des licences jeunes;-0.0300;
+Mois x entité « hors campagne » (toutes les activations après le 31 janvier);32.0000;
+Mois x entité au statut Vert;101.0000;sur 108
+Mois x entité au statut Orange;5.0000;sur 108
+Mois x entité au statut Rouge;2.0000;sur 108
+Communes à contrôler (top 100) : part des alertes R1-R4 de 2024-2025;41.7000;%

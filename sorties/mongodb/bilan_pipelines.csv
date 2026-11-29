@@ -1,0 +1,13 @@
+﻿pipeline;etapes;resultats;secondes
+local_01_activations_par_saison_et_tranche;$group > $project > $sort;12;15.2100
+local_02_recours_par_departement_2024;$match > $group > $lookup > $unwind > $project > $sort;100;8.3200
+local_03_federations_part_des_filles_2024;$match > $group > $match > $project > $sort;17;7.1300
+local_04_reforme_2025_par_departement;$match > $group > $lookup > $project > $sort;101;11.1000
+local_05_rentree_septembre_octobre;$match > $group > $sort;3;9.5700
+local_06_lignes_identiques_meme_jour;$match > $group > $match > $group;1;52.5500
+local_07_resume_commune_vers_collection;$match > $group > $group > $merge;0;35.1400
+atlas_01_activations_par_region_2024;$unwind > $match > $group > $project > $sort;17;0.5100
+atlas_02_communes_avec_et_sans_qpv;$unwind > $match > $group > $project;2;0.2900
+atlas_03_sport_numero_un_par_commune;$unwind > $match > $project > $group > $sort > $limit;10;0.2900
+atlas_04_communes_a_fort_taux;$match > $unwind > $match > $project > $sort > $limit;15;0.0500
+atlas_05_profils_ml_par_cluster;$match > $group > $project > $sort;4;0.0400

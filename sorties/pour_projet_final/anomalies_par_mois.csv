@@ -1,0 +1,458 @@
+﻿code_entite;scenario;mois;nb_alertes
+AC;R1 Âge hors règle;2022-09;13
+AC;R4 Fédération absente du département;2022-09;39
+AC;R5 Pic journalier atypique;2022-09;2594
+AC;R6 Lignes identiques (≥ 5);2022-09;4807
+ARA;R1 Âge hors règle;2022-09;6
+ARA;R4 Fédération absente du département;2022-09;3
+ARA;R5 Pic journalier atypique;2022-09;278
+ARA;R6 Lignes identiques (≥ 5);2022-09;2072
+IDF;R1 Âge hors règle;2022-09;5
+IDF;R4 Fédération absente du département;2022-09;83
+IDF;R5 Pic journalier atypique;2022-09;2174
+IDF;R6 Lignes identiques (≥ 5);2022-09;3962
+NAQ;R1 Âge hors règle;2022-09;1
+NAQ;R4 Fédération absente du département;2022-09;10
+NAQ;R5 Pic journalier atypique;2022-09;308
+NAQ;R6 Lignes identiques (≥ 5);2022-09;543
+OCC;R1 Âge hors règle;2022-09;5
+OCC;R4 Fédération absente du département;2022-09;7
+OCC;R5 Pic journalier atypique;2022-09;421
+OCC;R6 Lignes identiques (≥ 5);2022-09;1426
+PAC;R1 Âge hors règle;2022-09;2
+PAC;R4 Fédération absente du département;2022-09;1
+PAC;R5 Pic journalier atypique;2022-09;504
+PAC;R6 Lignes identiques (≥ 5);2022-09;2842
+AC;R1 Âge hors règle;2022-10;16
+AC;R4 Fédération absente du département;2022-10;226
+AC;R5 Pic journalier atypique;2022-10;5865
+AC;R6 Lignes identiques (≥ 5);2022-10;8488
+ARA;R1 Âge hors règle;2022-10;7
+ARA;R4 Fédération absente du département;2022-10;29
+ARA;R5 Pic journalier atypique;2022-10;1277
+ARA;R6 Lignes identiques (≥ 5);2022-10;2175
+IDF;R1 Âge hors règle;2022-10;5
+IDF;R4 Fédération absente du département;2022-10;54
+IDF;R5 Pic journalier atypique;2022-10;8238
+IDF;R6 Lignes identiques (≥ 5);2022-10;9425
+NAQ;R1 Âge hors règle;2022-10;4
+NAQ;R4 Fédération absente du département;2022-10;47
+NAQ;R5 Pic journalier atypique;2022-10;1002
+NAQ;R6 Lignes identiques (≥ 5);2022-10;1383
+OCC;R1 Âge hors règle;2022-10;9
+OCC;R4 Fédération absente du département;2022-10;93
+OCC;R5 Pic journalier atypique;2022-10;1172
+OCC;R6 Lignes identiques (≥ 5);2022-10;2559
+PAC;R1 Âge hors règle;2022-10;5
+PAC;R4 Fédération absente du département;2022-10;12
+PAC;R5 Pic journalier atypique;2022-10;912
+PAC;R6 Lignes identiques (≥ 5);2022-10;3283
+AC;R1 Âge hors règle;2022-11;17
+AC;R4 Fédération absente du département;2022-11;171
+AC;R5 Pic journalier atypique;2022-11;8900
+AC;R6 Lignes identiques (≥ 5);2022-11;7691
+ARA;R1 Âge hors règle;2022-11;5
+ARA;R4 Fédération absente du département;2022-11;48
+ARA;R5 Pic journalier atypique;2022-11;2576
+ARA;R6 Lignes identiques (≥ 5);2022-11;2989
+IDF;R1 Âge hors règle;2022-11;6
+IDF;R4 Fédération absente du département;2022-11;27
+IDF;R5 Pic journalier atypique;2022-11;6217
+IDF;R6 Lignes identiques (≥ 5);2022-11;6276
+NAQ;R1 Âge hors règle;2022-11;6
+NAQ;R4 Fédération absente du département;2022-11;24
+NAQ;R5 Pic journalier atypique;2022-11;1030
+NAQ;R6 Lignes identiques (≥ 5);2022-11;840
+OCC;R1 Âge hors règle;2022-11;5
+OCC;R4 Fédération absente du département;2022-11;37
+OCC;R5 Pic journalier atypique;2022-11;1027
+OCC;R6 Lignes identiques (≥ 5);2022-11;1799
+PAC;R1 Âge hors règle;2022-11;4
+PAC;R4 Fédération absente du département;2022-11;7
+PAC;R5 Pic journalier atypique;2022-11;614
+PAC;R6 Lignes identiques (≥ 5);2022-11;1697
+AC;R1 Âge hors règle;2022-12;585
+AC;R4 Fédération absente du département;2022-12;122
+AC;R5 Pic journalier atypique;2022-12;7440
+AC;R6 Lignes identiques (≥ 5);2022-12;8165
+ARA;R1 Âge hors règle;2022-12;9
+ARA;R4 Fédération absente du département;2022-12;24
+ARA;R5 Pic journalier atypique;2022-12;1060
+ARA;R6 Lignes identiques (≥ 5);2022-12;1375
+IDF;R1 Âge hors règle;2022-12;10
+IDF;R4 Fédération absente du département;2022-12;55
+IDF;R5 Pic journalier atypique;2022-12;12231
+IDF;R6 Lignes identiques (≥ 5);2022-12;10312
+NAQ;R1 Âge hors règle;2022-12;7
+NAQ;R4 Fédération absente du département;2022-12;34
+NAQ;R5 Pic journalier atypique;2022-12;1357
+NAQ;R6 Lignes identiques (≥ 5);2022-12;1075
+OCC;R1 Âge hors règle;2022-12;5
+OCC;R4 Fédération absente du département;2022-12;38
+OCC;R5 Pic journalier atypique;2022-12;1374
+OCC;R6 Lignes identiques (≥ 5);2022-12;2317
+PAC;R1 Âge hors règle;2022-12;3
+PAC;R4 Fédération absente du département;2022-12;1
+PAC;R5 Pic journalier atypique;2022-12;1032
+PAC;R6 Lignes identiques (≥ 5);2022-12;1776
+AC;R1 Âge hors règle;2023-01;87
+AC;R4 Fédération absente du département;2023-01;15
+AC;R5 Pic journalier atypique;2023-01;632
+AC;R6 Lignes identiques (≥ 5);2023-01;339
+ARA;R1 Âge hors règle;2023-01;1
+ARA;R4 Fédération absente du département;2023-01;3
+ARA;R5 Pic journalier atypique;2023-01;178
+ARA;R6 Lignes identiques (≥ 5);2023-01;149
+IDF;R4 Fédération absente du département;2023-01;3
+IDF;R5 Pic journalier atypique;2023-01;729
+IDF;R6 Lignes identiques (≥ 5);2023-01;361
+NAQ;R1 Âge hors règle;2023-01;1
+NAQ;R4 Fédération absente du département;2023-01;1
+NAQ;R5 Pic journalier atypique;2023-01;107
+NAQ;R6 Lignes identiques (≥ 5);2023-01;64
+OCC;R4 Fédération absente du département;2023-01;3
+OCC;R5 Pic journalier atypique;2023-01;245
+OCC;R6 Lignes identiques (≥ 5);2023-01;154
+PAC;R6 Lignes identiques (≥ 5);2023-01;36
+AC;R2 Activation tardive;2023-02;182
+ARA;R2 Activation tardive;2023-02;2
+IDF;R2 Activation tardive;2023-02;65
+IDF;R5 Pic journalier atypique;2023-02;31
+IDF;R6 Lignes identiques (≥ 5);2023-02;7
+NAQ;R2 Activation tardive;2023-02;4
+OCC;R2 Activation tardive;2023-02;113
+OCC;R5 Pic journalier atypique;2023-02;31
+OCC;R6 Lignes identiques (≥ 5);2023-02;22
+PAC;R2 Activation tardive;2023-02;11
+AC;R1 Âge hors règle;2023-03;1
+AC;R2 Activation tardive;2023-03;147
+AC;R6 Lignes identiques (≥ 5);2023-03;15
+ARA;R2 Activation tardive;2023-03;6
+IDF;R2 Activation tardive;2023-03;18
+NAQ;R2 Activation tardive;2023-03;2
+OCC;R2 Activation tardive;2023-03;1
+PAC;R2 Activation tardive;2023-03;3
+AC;R2 Activation tardive;2023-04;2
+AC;R1 Âge hors règle;2023-09;20
+AC;R4 Fédération absente du département;2023-09;70
+AC;R5 Pic journalier atypique;2023-09;1305
+AC;R6 Lignes identiques (≥ 5);2023-09;4517
+ARA;R1 Âge hors règle;2023-09;6
+ARA;R4 Fédération absente du département;2023-09;28
+ARA;R5 Pic journalier atypique;2023-09;467
+ARA;R6 Lignes identiques (≥ 5);2023-09;1989
+IDF;R1 Âge hors règle;2023-09;11
+IDF;R4 Fédération absente du département;2023-09;91
+IDF;R5 Pic journalier atypique;2023-09;1866
+IDF;R6 Lignes identiques (≥ 5);2023-09;4642
+NAQ;R1 Âge hors règle;2023-09;2
+NAQ;R4 Fédération absente du département;2023-09;44
+NAQ;R5 Pic journalier atypique;2023-09;31
+NAQ;R6 Lignes identiques (≥ 5);2023-09;406
+OCC;R1 Âge hors règle;2023-09;6
+OCC;R4 Fédération absente du département;2023-09;36
+OCC;R5 Pic journalier atypique;2023-09;68
+OCC;R6 Lignes identiques (≥ 5);2023-09;1339
+PAC;R1 Âge hors règle;2023-09;2
+PAC;R4 Fédération absente du département;2023-09;7
+PAC;R5 Pic journalier atypique;2023-09;295
+PAC;R6 Lignes identiques (≥ 5);2023-09;3614
+AC;R1 Âge hors règle;2023-10;31
+AC;R4 Fédération absente du département;2023-10;213
+AC;R5 Pic journalier atypique;2023-10;6613
+AC;R6 Lignes identiques (≥ 5);2023-10;10941
+ARA;R1 Âge hors règle;2023-10;8
+ARA;R4 Fédération absente du département;2023-10;112
+ARA;R5 Pic journalier atypique;2023-10;1429
+ARA;R6 Lignes identiques (≥ 5);2023-10;3072
+IDF;R1 Âge hors règle;2023-10;15
+IDF;R4 Fédération absente du département;2023-10;73
+IDF;R5 Pic journalier atypique;2023-10;6894
+IDF;R6 Lignes identiques (≥ 5);2023-10;11532
+NAQ;R1 Âge hors règle;2023-10;7
+NAQ;R4 Fédération absente du département;2023-10;80
+NAQ;R5 Pic journalier atypique;2023-10;1139
+NAQ;R6 Lignes identiques (≥ 5);2023-10;1427
+OCC;R1 Âge hors règle;2023-10;10
+OCC;R4 Fédération absente du département;2023-10;113
+OCC;R5 Pic journalier atypique;2023-10;1058
+OCC;R6 Lignes identiques (≥ 5);2023-10;4151
+PAC;R1 Âge hors règle;2023-10;4
+PAC;R4 Fédération absente du département;2023-10;26
+PAC;R5 Pic journalier atypique;2023-10;1578
+PAC;R6 Lignes identiques (≥ 5);2023-10;4994
+AC;R1 Âge hors règle;2023-11;30
+AC;R4 Fédération absente du département;2023-11;201
+AC;R5 Pic journalier atypique;2023-11;6519
+AC;R6 Lignes identiques (≥ 5);2023-11;7962
+ARA;R1 Âge hors règle;2023-11;6
+ARA;R4 Fédération absente du département;2023-11;42
+ARA;R5 Pic journalier atypique;2023-11;1441
+ARA;R6 Lignes identiques (≥ 5);2023-11;2509
+IDF;R1 Âge hors règle;2023-11;17
+IDF;R4 Fédération absente du département;2023-11;101
+IDF;R5 Pic journalier atypique;2023-11;9326
+IDF;R6 Lignes identiques (≥ 5);2023-11;9183
+NAQ;R1 Âge hors règle;2023-11;2
+NAQ;R4 Fédération absente du département;2023-11;112
+NAQ;R5 Pic journalier atypique;2023-11;1264
+NAQ;R6 Lignes identiques (≥ 5);2023-11;1218
+OCC;R1 Âge hors règle;2023-11;8
+OCC;R4 Fédération absente du département;2023-11;91
+OCC;R5 Pic journalier atypique;2023-11;1061
+OCC;R6 Lignes identiques (≥ 5);2023-11;2366
+PAC;R1 Âge hors règle;2023-11;11
+PAC;R4 Fédération absente du département;2023-11;7
+PAC;R5 Pic journalier atypique;2023-11;635
+PAC;R6 Lignes identiques (≥ 5);2023-11;1799
+AC;R1 Âge hors règle;2023-12;28
+AC;R4 Fédération absente du département;2023-12;141
+AC;R5 Pic journalier atypique;2023-12;7922
+AC;R6 Lignes identiques (≥ 5);2023-12;7152
+ARA;R1 Âge hors règle;2023-12;8
+ARA;R4 Fédération absente du département;2023-12;21
+ARA;R5 Pic journalier atypique;2023-12;1086
+ARA;R6 Lignes identiques (≥ 5);2023-12;1507
+IDF;R1 Âge hors règle;2023-12;18
+IDF;R4 Fédération absente du département;2023-12;60
+IDF;R5 Pic journalier atypique;2023-12;11271
+IDF;R6 Lignes identiques (≥ 5);2023-12;9906
+NAQ;R1 Âge hors règle;2023-12;2
+NAQ;R4 Fédération absente du département;2023-12;45
+NAQ;R5 Pic journalier atypique;2023-12;1099
+NAQ;R6 Lignes identiques (≥ 5);2023-12;806
+OCC;R1 Âge hors règle;2023-12;9
+OCC;R4 Fédération absente du département;2023-12;43
+OCC;R5 Pic journalier atypique;2023-12;1616
+OCC;R6 Lignes identiques (≥ 5);2023-12;1665
+PAC;R1 Âge hors règle;2023-12;1
+PAC;R4 Fédération absente du département;2023-12;6
+PAC;R5 Pic journalier atypique;2023-12;669
+PAC;R6 Lignes identiques (≥ 5);2023-12;1546
+AC;R1 Âge hors règle;2024-01;7
+AC;R4 Fédération absente du département;2024-01;14
+AC;R5 Pic journalier atypique;2024-01;726
+AC;R6 Lignes identiques (≥ 5);2024-01;509
+ARA;R4 Fédération absente du département;2024-01;7
+ARA;R5 Pic journalier atypique;2024-01;150
+ARA;R6 Lignes identiques (≥ 5);2024-01;75
+IDF;R1 Âge hors règle;2024-01;2
+IDF;R4 Fédération absente du département;2024-01;2
+IDF;R5 Pic journalier atypique;2024-01;204
+IDF;R6 Lignes identiques (≥ 5);2024-01;103
+NAQ;R4 Fédération absente du département;2024-01;6
+NAQ;R6 Lignes identiques (≥ 5);2024-01;6
+OCC;R4 Fédération absente du département;2024-01;20
+OCC;R5 Pic journalier atypique;2024-01;61
+OCC;R6 Lignes identiques (≥ 5);2024-01;33
+PAC;R4 Fédération absente du département;2024-01;1
+PAC;R5 Pic journalier atypique;2024-01;107
+PAC;R6 Lignes identiques (≥ 5);2024-01;149
+AC;R1 Âge hors règle;2024-02;2
+AC;R2 Activation tardive;2024-02;2357
+AC;R4 Fédération absente du département;2024-02;4
+AC;R5 Pic journalier atypique;2024-02;96
+AC;R6 Lignes identiques (≥ 5);2024-02;87
+ARA;R2 Activation tardive;2024-02;701
+ARA;R4 Fédération absente du département;2024-02;1
+IDF;R2 Activation tardive;2024-02;552
+IDF;R4 Fédération absente du département;2024-02;1
+IDF;R5 Pic journalier atypique;2024-02;49
+IDF;R6 Lignes identiques (≥ 5);2024-02;22
+NAQ;R1 Âge hors règle;2024-02;2
+NAQ;R2 Activation tardive;2024-02;521
+NAQ;R4 Fédération absente du département;2024-02;3
+OCC;R1 Âge hors règle;2024-02;1
+OCC;R2 Activation tardive;2024-02;528
+OCC;R4 Fédération absente du département;2024-02;6
+PAC;R2 Activation tardive;2024-02;369
+PAC;R4 Fédération absente du département;2024-02;1
+PAC;R5 Pic journalier atypique;2024-02;42
+PAC;R6 Lignes identiques (≥ 5);2024-02;30
+AC;R2 Activation tardive;2024-03;105
+ARA;R2 Activation tardive;2024-03;22
+IDF;R1 Âge hors règle;2024-03;1
+IDF;R2 Activation tardive;2024-03;251
+IDF;R5 Pic journalier atypique;2024-03;204
+IDF;R6 Lignes identiques (≥ 5);2024-03;210
+NAQ;R2 Activation tardive;2024-03;20
+OCC;R2 Activation tardive;2024-03;18
+PAC;R2 Activation tardive;2024-03;10
+AC;R2 Activation tardive;2024-04;26
+ARA;R2 Activation tardive;2024-04;11
+IDF;R2 Activation tardive;2024-04;18
+NAQ;R2 Activation tardive;2024-04;7
+OCC;R2 Activation tardive;2024-04;1
+PAC;R2 Activation tardive;2024-04;1
+AC;R1 Âge hors règle;2024-06;1
+AC;R4 Fédération absente du département;2024-06;31
+AC;R5 Pic journalier atypique;2024-06;263
+AC;R6 Lignes identiques (≥ 5);2024-06;307
+ARA;R4 Fédération absente du département;2024-06;46
+ARA;R5 Pic journalier atypique;2024-06;98
+ARA;R6 Lignes identiques (≥ 5);2024-06;138
+IDF;R4 Fédération absente du département;2024-06;27
+IDF;R5 Pic journalier atypique;2024-06;405
+IDF;R6 Lignes identiques (≥ 5);2024-06;536
+OCC;R3 Sur-recours local;2024-06;3
+OCC;R6 Lignes identiques (≥ 5);2024-06;170
+PAC;R5 Pic journalier atypique;2024-06;84
+PAC;R6 Lignes identiques (≥ 5);2024-06;322
+AC;R4 Fédération absente du département;2024-07;60
+AC;R5 Pic journalier atypique;2024-07;2003
+AC;R6 Lignes identiques (≥ 5);2024-07;1515
+ARA;R4 Fédération absente du département;2024-07;39
+ARA;R5 Pic journalier atypique;2024-07;767
+ARA;R6 Lignes identiques (≥ 5);2024-07;581
+IDF;R4 Fédération absente du département;2024-07;8
+IDF;R5 Pic journalier atypique;2024-07;1628
+IDF;R6 Lignes identiques (≥ 5);2024-07;1434
+NAQ;R6 Lignes identiques (≥ 5);2024-07;26
+OCC;R3 Sur-recours local;2024-07;6
+OCC;R5 Pic journalier atypique;2024-07;136
+OCC;R6 Lignes identiques (≥ 5);2024-07;185
+PAC;R5 Pic journalier atypique;2024-07;128
+PAC;R6 Lignes identiques (≥ 5);2024-07;214
+AC;R1 Âge hors règle;2024-08;1
+AC;R4 Fédération absente du département;2024-08;79
+AC;R5 Pic journalier atypique;2024-08;1240
+AC;R6 Lignes identiques (≥ 5);2024-08;907
+ARA;R4 Fédération absente du département;2024-08;14
+ARA;R5 Pic journalier atypique;2024-08;302
+ARA;R6 Lignes identiques (≥ 5);2024-08;299
+IDF;R4 Fédération absente du département;2024-08;3
+IDF;R5 Pic journalier atypique;2024-08;412
+IDF;R6 Lignes identiques (≥ 5);2024-08;419
+NAQ;R5 Pic journalier atypique;2024-08;112
+NAQ;R6 Lignes identiques (≥ 5);2024-08;89
+OCC;R3 Sur-recours local;2024-08;7
+OCC;R4 Fédération absente du département;2024-08;3
+OCC;R5 Pic journalier atypique;2024-08;154
+OCC;R6 Lignes identiques (≥ 5);2024-08;278
+PAC;R4 Fédération absente du département;2024-08;1
+PAC;R5 Pic journalier atypique;2024-08;85
+PAC;R6 Lignes identiques (≥ 5);2024-08;411
+AC;R1 Âge hors règle;2024-09;38
+AC;R4 Fédération absente du département;2024-09;405
+AC;R5 Pic journalier atypique;2024-09;3682
+AC;R6 Lignes identiques (≥ 5);2024-09;7903
+ARA;R1 Âge hors règle;2024-09;15
+ARA;R4 Fédération absente du département;2024-09;116
+ARA;R5 Pic journalier atypique;2024-09;826
+ARA;R6 Lignes identiques (≥ 5);2024-09;2381
+IDF;R1 Âge hors règle;2024-09;14
+IDF;R4 Fédération absente du département;2024-09;130
+IDF;R5 Pic journalier atypique;2024-09;1326
+IDF;R6 Lignes identiques (≥ 5);2024-09;6549
+NAQ;R1 Âge hors règle;2024-09;9
+NAQ;R4 Fédération absente du département;2024-09;84
+NAQ;R5 Pic journalier atypique;2024-09;256
+NAQ;R6 Lignes identiques (≥ 5);2024-09;827
+OCC;R1 Âge hors règle;2024-09;9
+OCC;R3 Sur-recours local;2024-09;84
+OCC;R4 Fédération absente du département;2024-09;58
+OCC;R5 Pic journalier atypique;2024-09;399
+OCC;R6 Lignes identiques (≥ 5);2024-09;2276
+PAC;R1 Âge hors règle;2024-09;12
+PAC;R4 Fédération absente du département;2024-09;4
+PAC;R5 Pic journalier atypique;2024-09;332
+PAC;R6 Lignes identiques (≥ 5);2024-09;4839
+AC;R1 Âge hors règle;2024-10;61
+AC;R4 Fédération absente du département;2024-10;490
+AC;R5 Pic journalier atypique;2024-10;7220
+AC;R6 Lignes identiques (≥ 5);2024-10;11842
+ARA;R1 Âge hors règle;2024-10;20
+ARA;R4 Fédération absente du département;2024-10;171
+ARA;R5 Pic journalier atypique;2024-10;1517
+ARA;R6 Lignes identiques (≥ 5);2024-10;3060
+IDF;R1 Âge hors règle;2024-10;27
+IDF;R4 Fédération absente du département;2024-10;151
+IDF;R5 Pic journalier atypique;2024-10;7175
+IDF;R6 Lignes identiques (≥ 5);2024-10;12089
+NAQ;R1 Âge hors règle;2024-10;14
+NAQ;R4 Fédération absente du département;2024-10;168
+NAQ;R5 Pic journalier atypique;2024-10;1463
+NAQ;R6 Lignes identiques (≥ 5);2024-10;1442
+OCC;R1 Âge hors règle;2024-10;19
+OCC;R3 Sur-recours local;2024-10;78
+OCC;R4 Fédération absente du département;2024-10;124
+OCC;R5 Pic journalier atypique;2024-10;1199
+OCC;R6 Lignes identiques (≥ 5);2024-10;3330
+PAC;R1 Âge hors règle;2024-10;13
+PAC;R4 Fédération absente du département;2024-10;24
+PAC;R5 Pic journalier atypique;2024-10;599
+PAC;R6 Lignes identiques (≥ 5);2024-10;4042
+AC;R1 Âge hors règle;2024-11;26
+AC;R4 Fédération absente du département;2024-11;313
+AC;R5 Pic journalier atypique;2024-11;7561
+AC;R6 Lignes identiques (≥ 5);2024-11;7573
+ARA;R1 Âge hors règle;2024-11;15
+ARA;R4 Fédération absente du département;2024-11;87
+ARA;R5 Pic journalier atypique;2024-11;1492
+ARA;R6 Lignes identiques (≥ 5);2024-11;2360
+IDF;R1 Âge hors règle;2024-11;7
+IDF;R4 Fédération absente du département;2024-11;88
+IDF;R5 Pic journalier atypique;2024-11;9986
+IDF;R6 Lignes identiques (≥ 5);2024-11;10381
+NAQ;R1 Âge hors règle;2024-11;12
+NAQ;R4 Fédération absente du département;2024-11;109
+NAQ;R5 Pic journalier atypique;2024-11;1865
+NAQ;R6 Lignes identiques (≥ 5);2024-11;1410
+OCC;R1 Âge hors règle;2024-11;15
+OCC;R3 Sur-recours local;2024-11;48
+OCC;R4 Fédération absente du département;2024-11;85
+OCC;R5 Pic journalier atypique;2024-11;1259
+OCC;R6 Lignes identiques (≥ 5);2024-11;2521
+PAC;R1 Âge hors règle;2024-11;4
+PAC;R4 Fédération absente du département;2024-11;26
+PAC;R5 Pic journalier atypique;2024-11;786
+PAC;R6 Lignes identiques (≥ 5);2024-11;2003
+AC;R1 Âge hors règle;2024-12;33
+AC;R4 Fédération absente du département;2024-12;266
+AC;R5 Pic journalier atypique;2024-12;8120
+AC;R6 Lignes identiques (≥ 5);2024-12;7451
+ARA;R1 Âge hors règle;2024-12;9
+ARA;R4 Fédération absente du département;2024-12;69
+ARA;R5 Pic journalier atypique;2024-12;1444
+ARA;R6 Lignes identiques (≥ 5);2024-12;2028
+IDF;R1 Âge hors règle;2024-12;16
+IDF;R4 Fédération absente du département;2024-12;68
+IDF;R5 Pic journalier atypique;2024-12;10362
+IDF;R6 Lignes identiques (≥ 5);2024-12;9603
+NAQ;R1 Âge hors règle;2024-12;11
+NAQ;R4 Fédération absente du département;2024-12;128
+NAQ;R5 Pic journalier atypique;2024-12;2196
+NAQ;R6 Lignes identiques (≥ 5);2024-12;1441
+OCC;R1 Âge hors règle;2024-12;8
+OCC;R3 Sur-recours local;2024-12;160
+OCC;R4 Fédération absente du département;2024-12;111
+OCC;R5 Pic journalier atypique;2024-12;1497
+OCC;R6 Lignes identiques (≥ 5);2024-12;2298
+PAC;R1 Âge hors règle;2024-12;4
+PAC;R4 Fédération absente du département;2024-12;12
+PAC;R5 Pic journalier atypique;2024-12;1235
+PAC;R6 Lignes identiques (≥ 5);2024-12;2266
+AC;R1 Âge hors règle;2025-01;4
+AC;R4 Fédération absente du département;2025-01;18
+AC;R5 Pic journalier atypique;2025-01;851
+AC;R6 Lignes identiques (≥ 5);2025-01;578
+ARA;R1 Âge hors règle;2025-01;1
+ARA;R4 Fédération absente du département;2025-01;7
+ARA;R5 Pic journalier atypique;2025-01;130
+ARA;R6 Lignes identiques (≥ 5);2025-01;93
+IDF;R4 Fédération absente du département;2025-01;5
+IDF;R5 Pic journalier atypique;2025-01;362
+IDF;R6 Lignes identiques (≥ 5);2025-01;217
+NAQ;R1 Âge hors règle;2025-01;1
+NAQ;R4 Fédération absente du département;2025-01;4
+NAQ;R5 Pic journalier atypique;2025-01;68
+NAQ;R6 Lignes identiques (≥ 5);2025-01;21
+OCC;R1 Âge hors règle;2025-01;1
+OCC;R3 Sur-recours local;2025-01;1
+OCC;R4 Fédération absente du département;2025-01;4
+OCC;R5 Pic journalier atypique;2025-01;142
+OCC;R6 Lignes identiques (≥ 5);2025-01;96
+PAC;R1 Âge hors règle;2025-01;1
+PAC;R5 Pic journalier atypique;2025-01;103
+PAC;R6 Lignes identiques (≥ 5);2025-01;128
+AC;R2 Activation tardive;2025-02;1

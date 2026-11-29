@@ -1,0 +1,168 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "bf4d53b1541178b9dcf0",
+  "position": {
+    "x": 960,
+    "y": 600,
+    "z": 1600,
+    "height": 425,
+    "width": 920,
+    "tabOrder": 1600
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Limites à annoncer",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#D64550",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Pas d'identifiant : une activation n'est pas une personne, pas de suivi d'une saison à l'autre.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Commune ambiguë : domicile du jeune ou siège du club.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Éligibles estimés : ARS départementale, population 2021.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Réforme simulée : les données 2025-2026 ne sont pas publiées.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Seuils choisis pour R3, R5, R6 et le feu tricolore : à faire varier avant de conclure.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Corrélation n'est pas causalité.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1B7F79'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

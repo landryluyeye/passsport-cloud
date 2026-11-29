@@ -1,0 +1,136 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "b8bb009646db44898cc5",
+  "position": {
+    "x": 1160,
+    "y": 615,
+    "z": 1500,
+    "height": 410,
+    "width": 720,
+    "tabOrder": 1500
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Lecture",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#1B7F79",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Aucun lien visible : corrélation de -0,03 entre le poids du pass et la croissance des licences jeunes.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Les fédérations où le pass pèse moins de 10 % ont même progressé davantage (+9,4 %) que celles où il pèse plus de 20 % (+2,5 %).",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ce n'est pas la preuve que le pass est inutile : il sert surtout à payer une licence que la famille aurait prise de toute façon, ou il évite des abandons. Sans identifiant, on ne peut pas suivre un jeune d'une année sur l'autre.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C",
+                      "fontStyle": "italic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1B7F79'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "$match": {
+      "code_commune": {
+        "$ne": null
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": {
+        "commune": "$code_commune",
+        "saison": "$saison"
+      },
+      "activations": {
+        "$sum": 1
+      },
+      "filles": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$sexe",
+                "F"
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$_id.commune",
+      "saisons": {
+        "$push": {
+          "saison": "$_id.saison",
+          "activations": "$activations",
+          "filles": "$filles"
+        }
+      },
+      "total": {
+        "$sum": "$activations"
+      }
+    }
+  },
+  {
+    "$merge": {
+      "into": "communes_resume",
+      "whenMatched": "replace",
+      "whenNotMatched": "insert"
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ad09072a2b3da610e4d7",
+  "displayName": "Que surveiller chaque mois ? Passerelle vers le projet final",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920
+}

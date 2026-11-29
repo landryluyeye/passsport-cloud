@@ -1,0 +1,33 @@
+[
+  {
+    "$unwind": "$saisons"
+  },
+  {
+    "$match": {
+      "saisons.saison": "2024-2025"
+    }
+  },
+  {
+    "$project": {
+      "premier": {
+        "$first": "$saisons.top_federations"
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$premier.federation",
+      "communes": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$sort": {
+      "communes": -1
+    }
+  },
+  {
+    "$limit": 10
+  }
+]

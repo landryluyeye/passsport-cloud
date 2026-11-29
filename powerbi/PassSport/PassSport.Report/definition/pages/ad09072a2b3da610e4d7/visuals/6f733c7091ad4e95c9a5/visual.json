@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "6f733c7091ad4e95c9a5",
+  "position": {
+    "x": 40,
+    "y": 1036,
+    "z": 2200,
+    "height": 36,
+    "width": 1840,
+    "tabOrder": 2200
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Méthode et limites : ",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#5F6B6D",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "une anomalie n'est pas une fraude : elle désigne un dossier à vérifier. Les volumes sont réels ; le délai de traitement du projet final reste simulé.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#5F6B6D",
+                      "fontStyle": "italic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

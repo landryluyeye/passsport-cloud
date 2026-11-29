@@ -1,0 +1,54 @@
+[
+  {
+    "$unwind": "$saisons"
+  },
+  {
+    "$match": {
+      "saisons.saison": "2024-2025"
+    }
+  },
+  {
+    "$group": {
+      "_id": "$region",
+      "activations": {
+        "$sum": "$saisons.activations"
+      },
+      "jeunes_6_17": {
+        "$sum": {
+          "$add": [
+            "$population.pop_6_13",
+            "$population.pop_14_17"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "region": "$_id",
+      "activations": 1,
+      "pour_1000_jeunes": {
+        "$round": [
+          {
+            "$multiply": [
+              1000,
+              {
+                "$divide": [
+                  "$activations",
+                  "$jeunes_6_17"
+                ]
+              }
+            ]
+          },
+          1
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "pour_1000_jeunes": -1
+    }
+  }
+]

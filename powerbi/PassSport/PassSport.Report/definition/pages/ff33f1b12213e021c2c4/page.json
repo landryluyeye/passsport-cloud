@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ff33f1b12213e021c2c4",
+  "displayName": "Combien de pass, et où ?",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "$match": {
+      "saison": "2024-2025"
+    }
+  },
+  {
+    "$group": {
+      "_id": {
+        "c": "$code_commune",
+        "j": "$date_activation",
+        "f": "$federation_court",
+        "a": "$age",
+        "s": "$sexe"
+      },
+      "n": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$match": {
+      "n": {
+        "$gt": 1
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": null,
+      "groupes": {
+        "$sum": 1
+      },
+      "lignes_en_double": {
+        "$sum": {
+          "$subtract": [
+            "$n",
+            1
+          ]
+        }
+      }
+    }
+  }
+]

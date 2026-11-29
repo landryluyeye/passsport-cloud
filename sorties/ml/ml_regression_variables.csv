@@ -1,0 +1,7 @@
+﻿variable;coefficient_standardise;importance_rf;libelle
+taux_ars_dep;6.5016;0.5231;Taux ARS du département
+clubs_pour_1000;17.1808;0.1531;Clubs pour 1 000 jeunes
+licences_pour_100;0.8675;0.1140;Licences jeunes pour 100 jeunes
+log_jeunes;-9.9521;0.0865;Taille (log des jeunes 6-17 ans)
+part_14_17;-5.6464;0.0712;Part des 14-17 ans
+a_qpv;8.7900;0.0521;Commune avec QPV

@@ -1,0 +1,19 @@
+﻿source;regle;lignes;detail
+activations;Lignes lues (enregistrements, lecture multiLine);4251995;Le fichier 2024 contient 1 097 noms de fédération coupés par un retour à la ligne : multiLine les recolle
+activations;Organisme CNOUS / CROUS harmonisé en CNOUS-CROUS;109919;
+activations;Organisme hors CAF / MSA / CNOUS-CROUS (valeur conservée, signalée);0;
+activations;Âge manquant;0;
+activations;Code INSEE manquant;1157;
+activations;Date illisible;0;
+activations;Commune absente du COG 2024 après rattachement;3171;
+activations;Activations sans code fédération INJEP (structures non fédérales ou agrément);75339;Loisir sportif marchand, Agrément Sport, Agrément JEP, Junior Stars, FNOMS, Sports populaires
+activations;Lignes écrites en couche propre (aucune supprimée : pas d'identifiant pour dédoublonner);4251995;
+licences 2019;Lignes lues;939328;
+licences 2019;Lignes « non réparties » (NR) conservées à part, hors cartes;823;
+clubs 2019;Lignes lues;119895;
+licences 2023;Lignes lues;1014746;
+licences 2023;Lignes « non réparties » (NR) conservées à part, hors cartes;727;
+clubs 2023;Lignes lues;121700;
+population;Lignes lues (commune x sexe x âge);5105484;
+population;Communes (COG 2024) avec population;34918;
+ars;Lignes département x année (foyers avec enfants);1010;

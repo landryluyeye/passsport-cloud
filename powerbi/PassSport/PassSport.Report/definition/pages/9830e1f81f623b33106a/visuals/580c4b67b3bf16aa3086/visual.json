@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "580c4b67b3bf16aa3086",
+  "position": {
+    "x": 40,
+    "y": 1036,
+    "z": 2200,
+    "height": 36,
+    "width": 1840,
+    "tabOrder": 2200
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Méthode et limites : ",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#5F6B6D",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "un modèle n'explique pas tout (R² 0,24) : l'écart désigne des communes à regarder de près, pas des coupables ; validation sur 20 % de communes jamais vues.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#5F6B6D",
+                      "fontStyle": "italic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

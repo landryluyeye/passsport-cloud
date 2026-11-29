@@ -1,0 +1,48 @@
+[
+  {
+    "$match": {
+      "ml.cluster_kmeans": {
+        "$exists": true
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$ml.profil",
+      "communes": {
+        "$sum": 1
+      },
+      "atypiques_dbscan": {
+        "$sum": {
+          "$cond": [
+            "$ml.atypique_dbscan",
+            1,
+            0
+          ]
+        }
+      },
+      "ecart_moyen_pass": {
+        "$avg": "$ml.ecart_rf"
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "profil": "$_id",
+      "communes": 1,
+      "atypiques_dbscan": 1,
+      "ecart_moyen_pass": {
+        "$round": [
+          "$ecart_moyen_pass",
+          1
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "communes": -1
+    }
+  }
+]

@@ -1,0 +1,6 @@
+﻿outil;format;secondes;lignes_resultat
+pandas;CSV;24.9000;329
+pandas;Parquet;1.0000;306
+Spark;CSV;28.6000;329
+Spark;Parquet;14.5000;309
+pandas;mémoire max (Mo);;1991

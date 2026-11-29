@@ -1,0 +1,91 @@
+[
+  {
+    "$match": {
+      "saison": "2024-2025",
+      "dep": {
+        "$ne": null
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$dep",
+      "activations": {
+        "$sum": 1
+      },
+      "exclus_6_13": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$gte": [
+                    "$age",
+                    6
+                  ]
+                },
+                {
+                  "$lte": [
+                    "$age",
+                    13
+                  ]
+                },
+                {
+                  "$in": [
+                    "$organisme",
+                    [
+                      "CAF",
+                      "MSA"
+                    ]
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$lookup": {
+      "from": "departements",
+      "localField": "_id",
+      "foreignField": "_id",
+      "as": "d"
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "dep": "$_id",
+      "nom": {
+        "$first": "$d.nom"
+      },
+      "activations": 1,
+      "exclus_6_13": 1,
+      "part_exclus_pct": {
+        "$round": [
+          {
+            "$multiply": [
+              100,
+              {
+                "$divide": [
+                  "$exclus_6_13",
+                  "$activations"
+                ]
+              }
+            ]
+          },
+          1
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "part_exclus_pct": -1
+    }
+  }
+]

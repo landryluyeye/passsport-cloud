@@ -1,0 +1,147 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "fd6e285812b88dce5c16",
+  "position": {
+    "x": 60,
+    "y": 790,
+    "z": 2500,
+    "height": 250,
+    "width": 1800,
+    "tabOrder": 2500
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Le fil rouge des trois projets",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#1B7F79",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Étude dataviz : où sont les 16,5 millions de licenciés ? (INJEP 2023, MySQL, Power BI).",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ce projet : qui l'État aide-t-il à devenir licencié avec le Pass'Sport, que change la réforme, et comment contrôler ? Refait sur une architecture cloud et locale (Colab, MongoDB, Neo4j, MySQL) avec du machine learning.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Projet final : comment le ministère pilote-t-il ses risques ? Il reçoit d'ici les alertes mensuelles par entité (page 7).",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sources : data.gouv.fr (Pass'Sport, licences et clubs INJEP 2019 et 2023), INSEE (population 2021, COG 2024), CNAF (ARS), ANCT (QPV). Cliquez sur une tuile pour ouvrir une page ; le bouton « Accueil » ramène ici.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#5F6B6D",
+                      "fontStyle": "italic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1B7F79'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

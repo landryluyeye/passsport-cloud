@@ -1,0 +1,69 @@
+{
+  "name": "PassSport",
+  "dataColors": [
+    "#1B7F79",
+    "#12239E",
+    "#E66C37",
+    "#6B007B",
+    "#E044A7",
+    "#744EC2",
+    "#D9B300",
+    "#D64550",
+    "#3599B8",
+    "#4AC5BB",
+    "#5F6B6D",
+    "#FB8281"
+  ],
+  "foreground": "#1F2D2C",
+  "background": "#FFFFFF",
+  "tableAccent": "#1B7F79",
+  "good": "#1A9850",
+  "neutral": "#F2C811",
+  "bad": "#D73027",
+  "maximum": "#1B7F79",
+  "center": "#CFE6E4",
+  "minimum": "#F1F7F6",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#1F2D2C"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 30,
+      "color": "#1B7F79"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#5F6B6D"
+    }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F7F7"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F7F7"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

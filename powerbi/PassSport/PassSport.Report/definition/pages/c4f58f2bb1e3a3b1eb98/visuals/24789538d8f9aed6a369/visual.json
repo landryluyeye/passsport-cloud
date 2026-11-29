@@ -1,0 +1,180 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "24789538d8f9aed6a369",
+  "position": {
+    "x": 40,
+    "y": 165,
+    "z": 1300,
+    "height": 420,
+    "width": 900,
+    "tabOrder": 1300
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "La chaîne de traitement",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#1B7F79",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "1. Collecte par l'API data.gouv.fr (Colab) : 7 sources ouvertes, 11,6 millions de lignes, 1,25 Go.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "2. Couche brute : les fichiers tels que téléchargés, jamais modifiés.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "3. Couche propre (Spark, Parquet) : lecture multiLine, communes rattachées au COG 2024, fédérations reliées aux codes INJEP.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "4. Couche métier (Spark) : indicateurs Q1 à Q8, six règles de cohérence, fichiers CSV pour Power BI.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "5. Contrôles : 16 535 056 licences 2023 retrouvées (comme dans l'étude dataviz), écart médian de 0,19 % avec le Pass'Sport officiel.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "6. Bases : MongoDB (local et Atlas, 12 pipelines), Neo4j Aura (graphe), MySQL (étoile, fonctions et procédures) ; ce rapport lit MySQL.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F2D2C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Colab : extraction, Spark, machine learning · PyCharm : ingestion, MySQL, pipelines Python · dépôt GitHub versionné.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#5F6B6D",
+                      "fontStyle": "italic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1B7F79'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
