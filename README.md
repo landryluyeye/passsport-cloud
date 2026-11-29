@@ -58,7 +58,8 @@ mongodb/pipelines/   12 pipelines exportés de Compass (.json) : 7 sur MongoDB l
 neo4j/requetes.cypher   7 requêtes Cypher
 sql/         01 base et utilisateur · 02 schéma en étoile · 03 fonctions · 04 procédures · 05 requêtes d'analyse
 powerbi/     rapport Power BI de référence au format projet (.pbip), branché sur MySQL
-docs/        schémas (workflow, outils, étoile MySQL), captures d'écran de chaque étape
+docs/        schémas (workflow, outils, étoile MySQL)
+captures/    captures d'écran de chaque étape (PC, Colab, Power BI)
 sorties/     résultats (CSV, graphiques) ; les données brutes ne sont pas versionnées
 ```
 
@@ -82,17 +83,17 @@ python scripts/11_graphiques.py
 
 Dans Colab, les mots de passe se saisissent dans le panneau **Secrets** (icône clé), et les données restent sur Google Drive (`MyDrive/passsport_cloud`). Colab n'écrit pas directement dans le MySQL du PC : pas de tunnel ngrok, qui exposerait la base sur Internet. Les Parquet passent par Google Drive.
 
-Power BI : le rapport présenté (9 pages : accueil, 7 questions, méthode) a été construit à la main en lisant les tables `pbi_*` de MySQL ; ses pages sont dans `docs/captures/`. Le modèle de référence `powerbi/PassSport/PassSport.pbip` s'ouvre en vérifiant les paramètres **Serveur** (`localhost:3306`) et **Base** (`passsport`), puis Actualiser.
+Power BI : le rapport présenté (9 pages : accueil, 7 questions, méthode) a été construit à la main en lisant les tables `pbi_*` de MySQL ; ses pages sont dans `captures/`. Le modèle de référence `powerbi/PassSport/PassSport.pbip` s'ouvre en vérifiant les paramètres **Serveur** (`localhost:3306`) et **Base** (`passsport`), puis Actualiser.
 
 ## Captures
 
 | Étape | Capture |
 |---|---|
-| Power BI · accueil | ![Accueil](docs/captures/pbi_00_accueil.png) |
-| Power BI · où agir | ![Où agir](docs/captures/pbi_05_ou_agir.png) |
-| Power BI · alertes et passerelle | ![Alertes](docs/captures/pbi_07_alertes.png) |
+| Power BI · accueil | ![Accueil](captures/pbi_00_accueil.png) |
+| Power BI · où agir | ![Où agir](captures/pbi_05_ou_agir.png) |
+| Power BI · alertes et passerelle | ![Alertes](captures/pbi_07_alertes.png) |
 
-Toutes les captures (Colab, Atlas, Aura, Compass, Workbench, PyCharm, Power BI) sont listées dans [docs/captures/README.md](docs/captures/README.md).
+Toutes les captures (Colab, Atlas, Aura, Compass, Workbench, PyCharm, Power BI) sont listées dans [captures/](captures/).
 
 ## Limites
 
