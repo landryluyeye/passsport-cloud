@@ -10,7 +10,8 @@ import os
 import sys
 from pathlib import Path
 
-EN_COLAB = "google.colab" in sys.modules
+# Colab : module chargé dans le noyau, ou dossier Drive monté (cas d'un script lancé par !python)
+EN_COLAB = "google.colab" in sys.modules or Path("/content/drive/MyDrive").is_dir()
 CODE = Path(__file__).resolve().parents[1]          # dépôt GitHub : scripts, sql, mongodb, neo4j
 if EN_COLAB:                                         # dans Colab, les données vont sur Google Drive (elles survivent à la session)
     RACINE = Path("/content/drive/MyDrive/passsport_cloud")
@@ -36,7 +37,7 @@ def _lire_env():
         for ligne in f.read_text(encoding="utf-8").splitlines():
             if "=" in ligne and not ligne.strip().startswith("#"):
                 k, v = ligne.split("=", 1)
-                os.environ[k.strip()] = v.strip()
+                os.environ[k.strip()] = v.strip()   # le .env du projet passe avant une ancienne variable Windows
 
 
 _lire_env()
@@ -69,7 +70,9 @@ def mongo_atlas():
 def neo4j_aura():
     """Instance Neo4j Aura Free. URI du type neo4j+s://xxxx.databases.neo4j.io"""
     from neo4j import GraphDatabase
-    return GraphDatabase.driver(secret("NEO4J_URI"), auth=(secret("NEO4J_USER", "neo4j"), secret("NEO4J_PASSWORD")))
+    # Utilisateur : celui du fichier .txt d'Aura (sur les instances récentes, c'est l'ID de l'instance, pas « neo4j »)
+    # URI : neo4j+s:// en général ; neo4j+ssc:// si un antivirus inspecte le TLS sur le PC
+    return GraphDatabase.driver(secret("NEO4J_URI"), auth=(secret("NEO4J_USER") or secret("NEO4J_USERNAME") or "neo4j", secret("NEO4J_PASSWORD")))
 
 
 def mysql_local(base="passsport"):

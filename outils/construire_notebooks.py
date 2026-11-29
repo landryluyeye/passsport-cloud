@@ -61,7 +61,7 @@ for nom, (titre, scripts, secrets) in NOTEBOOKS.items():
     for s in scripts:
         if s.startswith("!"):
             c.append(nbf.v4.new_markdown_cell(f"### Script `{s[1:].split()[0]}` lancé tel quel"))
-            c.append(nbf.v4.new_code_cell(f"!cd /content/passsport_cloud && python scripts/{s[1:]}"))
+            c.append(nbf.v4.new_code_cell(f"%cd /content/passsport_cloud\n%run scripts/{s[1:]}"))   # %run : même noyau, donc Drive et Secrets visibles
             continue
         entete, blocs = cellules(s)
         c.append(nbf.v4.new_markdown_cell(f"## `{s}`\n\n```\n{entete}\n```"))
