@@ -1,0 +1,39 @@
+# Contrôle automatique du dépôt Pass'Sport à chaque envoi (push) ou demande de fusion (pull request).
+# Aucun mot de passe ni aucune base : uniquement le code et un petit échantillon fabriqué à la volée.
+name: Contrôle du projet
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:        # bouton « Run workflow » dans l'onglet Actions
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Installer les bibliothèques de calcul
+        run: pip install pandas pyarrow polars
+
+      - name: 1. Aucun secret dans le dépôt
+        run: |
+          if git ls-files | grep -E '(^|/)\.env$'; then echo "Un fichier .env est suivi par Git : à retirer"; exit 1; fi
+          # les exemples (MOT_DE_PASSE, cluster0.xxxx) sont autorisés ; un vrai mot de passe ne l'est pas
+          if git grep -nE 'mongodb\+srv://[^:<"]+:[^@<"]+@' -- ':!*.md' | grep -vE 'MOT_DE_PASSE|xxxx'; then echo "Chaîne de connexion avec mot de passe trouvée"; exit 1; fi
+          echo "Aucun secret détecté"
+
+      - name: 2. Tous les scripts Python se compilent
+        run: python -m compileall -q scripts outils
+
+      - name: 3. pandas, PyArrow et Polars donnent les mêmes chiffres sur un échantillon
+        run: python outils/ci/verifier_echantillon.py

@@ -1,0 +1,11 @@
+﻿mode;taches_paralleles;donnees;secondes_mediane;partitions;total;controle;demarrage_s;acceleration_vs_1_coeur
+local[1];1;CSV bruts (3 saisons);36.2700;3;4251995;OK;26.1000;1.0000
+local[1];1;Parquet (lac 2_propre);2.8800;1;4251995;OK;26.1000;1.0000
+local[2];2;CSV bruts (3 saisons);26.5900;3;4251995;OK;0.8000;1.3600
+local[2];2;Parquet (lac 2_propre);1.9100;3;4251995;OK;0.8000;1.5100
+local[4];4;CSV bruts (3 saisons);16.1600;3;4251995;OK;0.7000;2.2400
+local[4];4;Parquet (lac 2_propre);1.4400;4;4251995;OK;0.7000;2.0000
+local[*];8;CSV bruts (3 saisons);18.0400;3;4251995;OK;0.7000;2.0100
+local[*];8;Parquet (lac 2_propre);1.3700;8;4251995;OK;0.7000;2.1000
+spark://localhost:7077;4;CSV bruts (3 saisons);17.2700;3;4251995;OK;13.2000;2.1000
+spark://localhost:7077;4;Parquet (lac 2_propre);1.8500;4;4251995;OK;13.2000;1.5600

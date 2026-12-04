@@ -83,8 +83,61 @@ def mysql_local(base="passsport"):
                                    database=base, allow_local_infile=True, autocommit=True)
 
 
+# ------------------------------------------------------------------ Java pour Spark
+def _version_java(dossier):
+    """Numéro de version majeur du Java d'un dossier (11, 17, 21...), ou None."""
+    import re
+    import subprocess
+    exe = Path(dossier) / "bin" / ("java.exe" if os.name == "nt" else "java")
+    if not exe.exists():
+        return None
+    try:
+        txt = subprocess.run([str(exe), "-version"], capture_output=True, text=True, timeout=20).stderr
+        v = re.search(r'version "(\d+)(?:\.(\d+))?', txt)
+        return (int(v.group(2)) if v.group(1) == "1" else int(v.group(1))) if v else None
+    except Exception:
+        return None
+
+
+_JAVA_REGLE = None
+
+
+def regler_java():
+    """Spark 3.5 a besoin de Java 8, 11, 17 (ou 21). Un Java plus récent (23, 24, 25...) plante au démarrage
+    avec « getSubject is not supported ». On garde JAVA_HOME s'il convient ; sinon on cherche un Java 11 ou 17
+    installé (Program Files, AppData) et on l'utilise pour ce script seulement. Rien n'est modifié dans Windows."""
+    global _JAVA_REGLE
+    if _JAVA_REGLE:
+        return _JAVA_REGLE
+    bons = (8, 11, 17, 21)
+    actuel = os.environ.get("JAVA_HOME")
+    v = _version_java(actuel) if actuel else None
+    if v not in bons:
+        racines = [Path(os.environ[k]) for k in ("ProgramFiles", "ProgramW6432", "LOCALAPPDATA") if os.environ.get(k)] + [Path("/usr/lib/jvm")]
+        candidats = set()
+        for r in racines:
+            if r.is_dir():
+                candidats |= {d for d in r.glob("*/*") if d.is_dir() and any(m in d.name.lower() for m in ("jdk", "jre", "java"))}
+                candidats |= {d for d in r.glob("*") if d.is_dir() and "jdk" in d.name.lower()}
+        trouves = sorted(((_version_java(d), d) for d in candidats), key=lambda x: (x[0] not in (11, 17), str(x[1])))
+        trouves = [(vv, d) for vv, d in trouves if vv in bons]
+        if trouves:
+            v, d = trouves[0]
+            actuel = str(d)
+            os.environ["JAVA_HOME"] = actuel
+            os.environ["PATH"] = str(d / "bin") + os.pathsep + os.environ.get("PATH", "")
+        else:  # dernier recours (Java 18 à 23) : réautoriser l'ancien mécanisme de sécurité dont Hadoop a besoin
+            os.environ["JDK_JAVA_OPTIONS"] = (os.environ.get("JDK_JAVA_OPTIONS", "") + " -Djava.security.manager=allow").strip()
+    print(f"Java pour Spark : {actuel or 'celui du PATH'} (version {v or '?'})" +
+          ("" if v in bons else "  -> ATTENTION : Spark 3.5 veut Java 11 ou 17 ; installe-le ou indique son dossier dans JAVA_HOME (fichier .env)"))
+    _JAVA_REGLE = (actuel, v)
+    return _JAVA_REGLE
+
+
 def spark_session(nom="passsport_cloud"):
     """Session Spark locale (Colab ou PC). Mémoire réglable : SPARK_MEMOIRE (4g par défaut, 2g sur un PC de 8 Go)."""
+    if not EN_COLAB:
+        regler_java()
     os.environ.setdefault("PYSPARK_PYTHON", sys.executable)
     os.environ.setdefault("PYSPARK_DRIVER_PYTHON", sys.executable)
     from pyspark.sql import SparkSession
